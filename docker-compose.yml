@@ -1,0 +1,548 @@
+version: '3.9'
+
+networks:
+  luvio-mesh:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  mongo_data:
+  redis_data:
+  rabbitmq_data:
+
+services:
+  # ========================================================
+  # 1. DATABASE, CACHING & EVENT BROKER INFRASTRUCTURE LAYER
+  # ========================================================
+
+  # PostgreSQL: Financial Source of Truth (Wallets, Double-Entry Ledger, Obligations, Inbox)
+  postgres:
+    image: postgres:16-alpine
+    container_name: luvio-postgres-financial-core
+    restart: always
+    environment:
+      POSTGRES_DB: luvio_financial_core
+      POSTGRES_USER: luvio_admin
+      POSTGRES_PASSWORD: luvio_secure_postgres_pass_2026
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - luvio-mesh
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U luvio_admin -d luvio_financial_core"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 1024M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # MongoDB: Business Data Source of Truth (Catalog, Stores, Profiles, Outbox)
+  mongodb:
+    image: mongo:7-jammy
+    container_name: luvio-mongo-business-data
+    restart: always
+    environment:
+      MONGO_INITDB_DATABASE: luvio_business
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - luvio-mesh
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 1024M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Redis: Distributed Token Revocation Blacklist, Session Cache & Sliding Window Velocity
+  redis:
+    image: redis:7-alpine
+    container_name: luvio-redis-cache
+    restart: always
+    command: redis-server --appendonly yes --requirepass luvio_secure_redis_pass_2026
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - luvio-mesh
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "luvio_secure_redis_pass_2026", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # RabbitMQ: Event Bus for Asynchronous Decoupling & Outbox Streaming
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: luvio-rabbitmq-event-bus
+    restart: always
+    environment:
+      RABBITMQ_DEFAULT_USER: luvio_broker
+      RABBITMQ_DEFAULT_PASS: luvio_broker_pass_2026
+    ports:
+      - "5672:5672"   # AMQP protocol
+      - "15672:15672" # RabbitMQ Management Web Dashboard
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - luvio-mesh
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ========================================================
+  # 2. APPLICATION API GATEWAY (Public Ingress & Rate Limiter)
+  # ========================================================
+  api-gateway:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.gateway
+    container_name: luvio-api-gateway
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+      REDIS_URL: redis://:luvio_secure_redis_pass_2026@redis:6379
+      IDENTITY_SERVICE_URL: http://identity-service:4001
+      USER_SERVICE_URL: http://user-service:4002
+      MERCHANT_SERVICE_URL: http://merchant-service:4003
+      TRANSACTION_SERVICE_URL: http://transaction-service:4004
+      CASHBACK_ENGINE_URL: http://cashback-engine:4005
+      WALLET_SERVICE_URL: http://wallet-service:4006
+      LEDGER_SERVICE_URL: http://ledger-service:4007
+      WITHDRAWAL_SERVICE_URL: http://withdrawal-service:4008
+      FRAUD_SERVICE_URL: http://fraud-service:4009
+      SETTLEMENT_SERVICE_URL: http://settlement-service:4010
+      NOTIFICATION_SERVICE_URL: http://notification-service:4011
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ========================================================
+  # 3. INDEPENDENT AUTONOMOUS MICROSERVICES
+  # ========================================================
+
+  # Service 1: Identity & RBAC Service (Port 4001)
+  identity-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/identity/standalone.ts
+        SERVICE_PORT: 4001
+    container_name: luvio-identity-service
+    restart: always
+    ports:
+      - "4001:4001"
+    environment:
+      PORT: 4001
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+      REDIS_URL: redis://:luvio_secure_redis_pass_2026@redis:6379
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 2: User Profile & eKYC Service (Port 4002)
+  user-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/user/standalone.ts
+        SERVICE_PORT: 4002
+    container_name: luvio-user-service
+    restart: always
+    ports:
+      - "4002:4002"
+    environment:
+      PORT: 4002
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 3: Merchant & Product Catalog Service (Port 4003)
+  merchant-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/merchant/standalone.ts
+        SERVICE_PORT: 4003
+    container_name: luvio-merchant-service
+    restart: always
+    ports:
+      - "4003:4003"
+    environment:
+      PORT: 4003
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 4: Transaction & Click Tracking Service (Port 4004)
+  transaction-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/transaction/standalone.ts
+        SERVICE_PORT: 4004
+    container_name: luvio-transaction-service
+    restart: always
+    ports:
+      - "4004:4004"
+    environment:
+      PORT: 4004
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 5: Cashback Calculation Engine (Port 4005, High-Scale Stateless)
+  cashback-engine:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/cashback-engine/standalone.ts
+        SERVICE_PORT: 4005
+    container_name: luvio-cashback-engine
+    restart: always
+    ports:
+      - "4005:4005"
+    environment:
+      PORT: 4005
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 6: Wallet Financial Service (Port 4006 - PostgreSQL Financial Core)
+  wallet-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/wallet/standalone.ts
+        SERVICE_PORT: 4006
+    container_name: luvio-wallet-service
+    restart: always
+    ports:
+      - "4006:4006"
+    environment:
+      PORT: 4006
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 7: Ledger Accounting Service (Port 4007 - PostgreSQL Double-Entry)
+  ledger-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/ledger/standalone.ts
+        SERVICE_PORT: 4007
+    container_name: luvio-ledger-service
+    restart: always
+    ports:
+      - "4007:4007"
+    environment:
+      PORT: 4007
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 8: Withdrawal & Payout Service (Port 4008 - PostgreSQL Disbursement)
+  withdrawal-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/withdrawal/standalone.ts
+        SERVICE_PORT: 4008
+    container_name: luvio-withdrawal-service
+    restart: always
+    ports:
+      - "4008:4008"
+    environment:
+      PORT: 4008
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 9: Fraud Detection Service (Port 4009)
+  fraud-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/fraud/standalone.ts
+        SERVICE_PORT: 4009
+    container_name: luvio-fraud-service
+    restart: always
+    ports:
+      - "4009:4009"
+    environment:
+      PORT: 4009
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+      REDIS_URL: redis://:luvio_secure_redis_pass_2026@redis:6379
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 10: Settlement & Reconciliation Service (Port 4010)
+  settlement-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/settlement/standalone.ts
+        SERVICE_PORT: 4010
+    container_name: luvio-settlement-service
+    restart: always
+    ports:
+      - "4010:4010"
+    environment:
+      PORT: 4010
+      DATABASE_URL: postgresql://luvio_admin:luvio_secure_postgres_pass_2026@postgres:5432/luvio_financial_core
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Service 11: Notification Multi-Channel Service (Port 4011)
+  notification-service:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.service
+      args:
+        SERVICE_PATH: src/server/microservices/notification/standalone.ts
+        SERVICE_PORT: 4011
+    container_name: luvio-notification-service
+    restart: always
+    ports:
+      - "4011:4011"
+    environment:
+      PORT: 4011
+      MONGODB_URI: mongodb://mongodb:27017/luvio_business
+    networks:
+      - luvio-mesh
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.05'
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

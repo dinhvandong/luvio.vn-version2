@@ -1,0 +1,61 @@
+[
+  {
+    "_id": "off_shopee_mega",
+    "merchantId": "m_shopee",
+    "merchantName": "Shopee",
+    "merchantLogo": "https://cf.shopee.vn/file/d4bbea4570b93bfd5fc65a6f88d44ca1",
+    "title": "Hoàn 20% cho đơn hàng Điện máy & Công nghệ",
+    "description": "Áp dụng cho mọi sản phẩm laptop, điện thoại, phụ kiện chính hãng Shopee Mall.",
+    "category": "Điện tử",
+    "cashbackRate": 20,
+    "displayCashback": "Hoàn tiền 20%",
+    "couponCode": "LUVIOEL20",
+    "expiryDate": "2026-12-31",
+    "terms": "Tối đa 250.000đ/đơn. Ghi nhận sau 24h đặt hàng.",
+    "popular": true
+  },
+  {
+    "_id": "off_lazada_beauty",
+    "merchantId": "m_lazada",
+    "merchantName": "Lazada",
+    "merchantLogo": "https://lzd-img-global.slatic.net/g/tps/tfs/TB19yZ2XVP7gK0jSZFjXXc5aXXa-600-600.png",
+    "title": "Mỹ phẩm & Chăm sóc sắc đẹp hoàn ngay 15%",
+    "description": "Làm đẹp rạng ngời cùng thương hiệu Estee Lauder, La Roche-Posay, L’Oreal.",
+    "category": "Sức khỏe",
+    "cashbackRate": 15,
+    "displayCashback": "Hoàn tiền 15%",
+    "couponCode": "LUVIOLAZ15",
+    "expiryDate": "2026-11-30",
+    "terms": "Không giới hạn số lần mua sắm trong tháng.",
+    "popular": true
+  },
+  {
+    "_id": "off_grab_food",
+    "merchantId": "m_grab",
+    "merchantName": "Grab",
+    "merchantLogo": "https://assets.grab.com/wp-content/uploads/sites/4/2021/04/15152028/grab-logo-circle.png",
+    "title": "Trưa nay ăn gì - Hoàn 10% đơn GrabFood",
+    "description": "Áp dụng cho mọi đơn ăn trưa, trà sữa, cafe đặt qua GrabFood.",
+    "category": "Ăn uống",
+    "cashbackRate": 10,
+    "displayCashback": "Hoàn tiền 10%",
+    "couponCode": "LUVIOGRABFOOD",
+    "expiryDate": "2026-12-31",
+    "terms": "Tối đa 30.000đ/đơn, áp dụng mỗi ngày.",
+    "popular": true
+  },
+  {
+    "_id": "off_agoda_hotel",
+    "merchantId": "m_agoda",
+    "merchantName": "Agoda",
+    "merchantLogo": "https://cdn6.agoda.net/images/kite-kitchen/brand-logo/agoda-logo.svg",
+    "title": "Nghỉ dưỡng 5 sao - Hoàn 8% toàn cầu",
+    "description": "Đặt phòng tại Đà Nẵng, Phú Quốc, Bali, Tokyo với hoàn tiền thẳng vào ví.",
+    "category": "Du lịch",
+    "cashbackRate": 8,
+    "displayCashback": "Hoàn tiền 8%",
+    "expiryDate": "2026-12-31",
+    "terms": "Xác nhận sau ngày trả phòng thành công.",
+    "popular": true
+  }
+]

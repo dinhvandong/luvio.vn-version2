@@ -1,0 +1,6 @@
+{
+  "name": "Luvio Merchant — Quản Lý Cửa Hàng & Đối Tác",
+  "description": "Cổng quản trị đối tác cửa hàng Luvio: quản lý chi nhánh, cấu hình hoàn tiền O2O, giả lập Webhook API đơn hàng, đối soát công nợ VietQR và thực thi SOP nghiệp vụ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "clk_ev_1793192079118",
+    "clickId": "clk_1793192079118_1injc",
+    "userId": "usr_shopper",
+    "merchantId": "m_shopee",
+    "merchantName": "Shopee",
+    "affiliateUrl": "https://shopee.vn/luvio-partner?aff_sub=clk_1793192079118_1injc&uid=usr_shopper",
+    "ip": "127.0.0.1",
+    "userAgent": "curl/7.88.1",
+    "createdAt": "2026-10-28T12:54:39.118Z",
+    "updatedAt": "2026-10-28T12:54:39.118Z"
+  }
+]

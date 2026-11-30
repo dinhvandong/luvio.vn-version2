@@ -1,0 +1,55 @@
+[
+  {
+    "_id": "dlq_demo_shopee_timeout_01",
+    "eventId": "evt_outbox_retry_fail_9941",
+    "service": "transaction-service",
+    "eventType": "PURCHASE_TRANSACTION_RECORDED",
+    "payload": {
+      "orderId": "ORD-SP-DEMO-9941",
+      "transactionId": "tx_demo_fail_9941",
+      "userId": "usr_shopper_01",
+      "merchantId": "m_shopee",
+      "merchantName": "Shopee Mall Official",
+      "cashbackAmount": 125000,
+      "partnerCommission": 200000,
+      "referralCommission": 20000,
+      "referrerId": "usr_referrer_01"
+    },
+    "retryCount": 3,
+    "failureReason": "Gateway Connection Timeout (Upstream Shopee Webhook 504 Gateway Timeout sau 3 lần retry)",
+    "stackTrace": "Error: Connection pool timeout after 15000ms at HttpClient.post (node:net:312)",
+    "status": "UNRESOLVED",
+    "traceId": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+    "failedAt": "2026-11-06T12:07:21.282Z",
+    "createdAt": "2026-11-06T14:07:21.282Z",
+    "updatedAt": "2026-11-06T14:07:21.282Z"
+  },
+  {
+    "_id": "dlq_1793974047271_8eayx",
+    "eventId": "sim_fail_1793974047271",
+    "service": "transaction-service",
+    "eventType": "PURCHASE_TRANSACTION_RECORDED",
+    "payload": {
+      "orderId": "ORD-DLQ-6148",
+      "transactionId": "tx_dlq_1793974047271",
+      "userId": "usr_shopper_01",
+      "merchantId": "m_shopee",
+      "merchantName": "Shopee Vietnam",
+      "cashbackAmount": 75000,
+      "partnerCommission": 120000,
+      "referralCommission": 12000,
+      "referrerId": "usr_referrer_01"
+    },
+    "retryCount": 3,
+    "failureReason": "Gateway Connection Timeout (Upstream Shopee Webhook 504 Timeout sau 3 lần retry)",
+    "stackTrace": "Error: ETIMEDOUT at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1146:16)",
+    "status": "REPLAYED",
+    "traceId": "00-0f7d0b6267434df4-68723000-01",
+    "failedAt": "2026-11-06T14:07:27.271Z",
+    "createdAt": "2026-11-06T14:07:27.271Z",
+    "updatedAt": "2026-11-06T14:07:31.971Z",
+    "replayedAt": "2026-11-06T14:07:31.971Z",
+    "replayedBy": "admin",
+    "notes": "Replayed successfully by admin"
+  }
+]

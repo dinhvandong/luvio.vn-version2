@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error":"#ba1a1a","surface-container-lowest":"#ffffff","surface-tint":"#0054d6","outline-variant":"#c2c6d8","inverse-on-surface":"#ecf1ff","tertiary-fixed-dim":"#3fdfa5","on-surface-variant":"#424656","primary-container":"#0066ff","on-error":"#ffffff","secondary-container":"#d04400","inverse-surface":"#263143","on-secondary-fixed-variant":"#822700","on-surface":"#111c2d","inverse-primary":"#b3c5ff","on-tertiary-container":"#e2ffed","on-background":"#111c2d","secondary":"#a63500","error-container":"#ffdad6","on-tertiary-fixed":"#002114","surface-container-high":"#dee8ff","surface-container-low":"#f0f3ff","primary-fixed-dim":"#b3c5ff","on-secondary":"#ffffff","on-primary-fixed-variant":"#003fa4","on-secondary-fixed":"#390c00","secondary-fixed":"#ffdbcf","outline":"#727687","surface-container-highest":"#d8e3fb","on-error-container":"#93000a","surface-dim":"#cfdaf2","secondary-fixed-dim":"#ffb59c","on-tertiary":"#ffffff","surface-bright":"#f9f9ff","surface-variant":"#d8e3fb","surface-container":"#e7eeff","on-secondary-container":"#fffbff","surface":"#f9f9ff","primary":"#0050cb","tertiary":"#006647","primary-fixed":"#dae1ff","tertiary-fixed":"#63fcc0","background":"#f9f9ff","on-primary-container":"#f8f7ff","tertiary-container":"#00825c","on-primary-fixed":"#001849","on-tertiary-fixed-variant":"#005138","on-primary":"#ffffff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","margin":"2rem","space-xl":"2.5rem","space-xs":"0.25rem","margin-mobile":"1rem","space-sm":"0.5rem","space-md":"1rem","space-lg":"1.5rem","gutter-mobile":"0.75rem"},"fontFamily":{"label-md":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"]},"fontSize":{"label-md":["13px",{"lineHeight":"18px","fontWeight":"600"}],"display-hero-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"800"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"42px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero":["48px",{"lineHeight":"58px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-md":["22px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-lg":["15px",{"lineHeight":"20px","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface min-h-screen flex flex-col antialiased"><header class="fixed top-0 inset-x-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg shrink-0"><a class="flex items-center gap-space-sm" data-path="trang-chu" href="#"><img alt="Luvio Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WoSeYbWns-pmZ_z556mIgcdGhBSbBdgYcdhQMDs6iAG4LglNt2eJ5ihxGITqYo4bu_H5bkc59qNIHMB1vfY1QUy58_-nsHWrUAPrfP37sKGGtgncWnnBZfnbKbq_h4KYYz-72dtXOyEMD53Uj0XPLWcDoXYQPNhoZahuPENvEEWlIFk77qJrJynm8ERi6Heg20YLXcWZPm4FL0qHT6BFRdC2tIX9ckGpb-E_kcg9MA1Q"/><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight">Luvio</span></a><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="text-primary font-bold bg-surface-container-low px-3 py-1.5 rounded-lg"><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-3 py-1.5 transition-colors" data-path="trang-chu" href="#">Trang chủ</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-3 py-1.5 transition-colors" data-path="kham-pha-uu-dai" href="#">Khám phá ưu đãi &amp; Cửa hàng</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-3 py-1.5 transition-colors" data-path="chi-tiet-danh-muc" href="#">Ngành hàng &amp; Danh mục</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-3 py-1.5 transition-colors" data-path="chi-tiet-thuong-hieu" href="#">Chi tiết thương hiệu</a><a class="text-on-surface-variant hover:text-on-surface font-label-md text-label-md px-3 py-1.5 transition-colors" data-path="bang-dieu-khien-vi" href="#">Bảng điều khiển &amp; Ví cá nhân</a></nav></div><div class="flex-1 max-w-md hidden lg:block"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none">search</span><input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline pl-10 pr-4 py-2 rounded-full font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Tìm cửa hàng, sản phẩm, dịch vụ..." type="text"/></div></div><div class="flex items-center gap-space-md shrink-0"><button aria-label="Thông báo" class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-full transition-colors relative" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-secondary rounded-full"></span></button><div class="flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container px-3.5 py-1.5 rounded-full transition-colors"><span class="material-symbols-outlined text-tertiary text-[18px]">account_balance_wallet</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Số dư ví</span><span class="font-label-md text-label-md text-tertiary leading-tight">1.250.000₫</span></div></div><div class="relative flex items-center gap-space-xs pl-space-xs"><button aria-label="Tài khoản" class="flex items-center gap-space-xs p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSPKSgVKLCQG6c7HlkL-ghd3AfWHrptCWIk1LYb9zEWXHQFMc9HNIzgK_VAjlpQmsEs2HXrifIsGHDaR_Yq_Gz56e2qaCFZK1Q48Y6Hq2SZd-ff_AWUJUz8h0JokesS1mD-Magy4VYd0aLV1GSmAAgIA-0nFg8_CMZJArymer30_89_1sX7GxfdgTpMkPGBYLa_xELSlAICFnVejgUE1AZ20XiSptMzKE7RxLZDmLz"/><span class="material-symbols-outlined text-outline text-[18px]">expand_more</span></button></div></div></div></header><main class="w-full pt-20 bg-background flex-1"><div class="flex flex-col w-full">
+<!-- BREADCRUMB & CATEGORY HERO HEADER -->
+<section class="w-full bg-surface-container-low/70 py-space-lg relative overflow-hidden">
+<!-- Atmospheric Ambient Glows -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 left-1/3 w-80 h-80 bg-secondary/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-gutter relative z-10 flex flex-col gap-space-lg">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span> Trang chủ
+        </a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Danh mục &amp; Khám phá</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-primary font-bold">Ẩm thực &amp; Nhà hàng</span>
+</nav>
+<!-- Category Hero Title & Visual Overview -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1 bg-surface-container rounded-full text-primary font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">restaurant_menu</span>
+              Ngành hàng trọng điểm
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+              Hoàn tiền lên tới 25%
+            </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight flex items-center gap-space-sm">
+            Ẩm Thực &amp; Nhà Hàng
+            <span class="font-headline-sm text-headline-sm text-on-surface-variant font-normal hidden sm:inline">(Food &amp; Beverage)</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Khám phá hơn 1.200+ nhà hàng, quán cà phê, chuỗi trà sữa và ứng dụng giao nhận hoàn tiền thật mỗi ngày qua app Luvio hoặc quét mã thanh toán trực tiếp tại bàn ăn.
+          </p>
+<!-- Key Metrics / Micro Visual Counter -->
+<div class="grid grid-cols-3 gap-space-md pt-space-xs max-w-xl">
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1.250+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cửa hàng đối tác</span>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">18.500+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Giao dịch / tuần</span>
+</div>
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col">
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">25%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hoàn tiền tức thì</span>
+</div>
+</div>
+</div>
+<!-- Metric Accent Illustration / Interactive Badge Tile -->
+<div class="lg:col-span-4 flex justify-center lg:justify-end">
+<div class="relative w-full max-w-xs p-5 bg-gradient-to-br from-surface-container-lowest to-surface-container rounded-2xl shadow-md overflow-hidden">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface">Đảm bảo Luvio</span>
+</div>
+<span class="text-tertiary font-label-sm text-label-sm font-bold bg-tertiary-container/10 px-2 py-0.5 rounded">Tự động 100%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+              Không cần giữ hóa đơn giấy. Thanh toán bằng ví Luvio Pay hoặc liên kết thẻ ngân hàng để nhận hoàn tiền trong 1 - 24 giờ.
+            </p>
+<div class="flex items-center gap-2 pt-2 text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+<span>Rút tiền về thẻ ngân hàng 24/7 không phí</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Sub-category Filter Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 pt-space-xs scrollbar-none">
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary whitespace-nowrap shadow-sm hover:bg-primary-container transition-colors shrink-0">
+          Tất cả
+        </button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_cafe</span>
+          Cà phê &amp; Trà sữa <span class="text-secondary font-bold text-[11px]">(Hoàn đến 20%)</span>
+</button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">skillet</span>
+          Nhà hàng lẩu nướng <span class="text-primary font-bold text-[11px]">(Hoàn 15%)</span>
+</button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">two_wheeler</span>
+          Giao đồ ăn tận nơi (ShopeeFood, GrabFood)
+        </button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0">
+          Buffet &amp; Khách sạn
+        </button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0">
+          Bánh ngọt &amp; Tráng miệng
+        </button>
+<button class="px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-lowest hover:bg-surface-container text-on-surface whitespace-nowrap transition-colors shadow-sm shrink-0">
+          Fastfood &amp; Gà rán
+        </button>
+</div>
+</div>
+</section>
+<!-- SPECIAL MEGA SPOTLIGHT OFFER BANNER -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter mt-space-lg">
+<div class="relative w-full rounded-2xl overflow-hidden bg-gradient-to-r from-primary via-primary-container to-secondary p-space-md sm:p-space-lg text-on-primary shadow-xl">
+<!-- Decorative Background Grid Accent -->
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-14 h-14 rounded-2xl bg-on-primary/10 backdrop-blur-md flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[32px] text-on-primary">local_fire_department</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-wide">
+                Spotlight Tháng 10
+              </span>
+<span class="font-label-sm text-label-sm text-on-primary/90 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> Kết thúc trong 03 ngày 14:22:08
+              </span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-primary">
+              Tuần Lễ Ẩm Thực Sài Gòn &amp; Hà Nội
+            </h2>
+<p class="font-body-md text-body-md text-on-primary/90">
+              Tặng thêm voucher giảm ngay <strong class="text-tertiary-fixed font-bold">50.000₫</strong> + <strong class="text-tertiary-fixed font-bold">Nhân đôi % Hoàn tiền</strong> khi quét mã thanh toán Luvio QR tại 500+ điểm F&amp;B đối tác liên kết!
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0 w-full sm:w-auto">
+<button class="w-full sm:w-auto px-6 py-3 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold shadow-md hover:bg-surface-container-high transition-transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+<span>Xem deal độc quyền</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- MAIN LISTING SECTION WITH COMBINED SMART FILTER -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-xl flex flex-col gap-space-lg">
+<!-- Filter Control Header Panel -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col gap-space-md">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<!-- Area Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span> Khu vực / Tỉnh thành
+          </label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface rounded-xl px-3.5 py-2.5 font-label-md text-label-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/20">
+<option value="all">Toàn quốc (Hồ Chí Minh, HN, ĐN...)</option>
+<option selected="" value="hcm">TP. Hồ Chí Minh (Q.1, Q.3, Bình Thạnh...)</option>
+<option value="hn">Hà Nội (Hoàn Kiếm, Cầu Giấy...)</option>
+<option value="dn">Đà Nẵng &amp; Miền Trung</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Redemption Channel -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">qr_code_scanner</span> Hình thức tích lũy
+          </label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface rounded-xl px-3.5 py-2.5 font-label-md text-label-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/20">
+<option value="all">Tất cả hình thức</option>
+<option value="instore">Quét QR tại quầy (O2O In-store)</option>
+<option value="voucher">Mua E-Voucher / Coupon online</option>
+<option value="delivery">Đặt món qua app giao hàng</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Cashback Rate Filter -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">percent</span> Mức hoàn tiền
+          </label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface rounded-xl px-3.5 py-2.5 font-label-md text-label-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/20">
+<option value="all">Tất cả mức hoàn</option>
+<option value="high">Trên 15% (Cực cao)</option>
+<option value="mid">Từ 10% - 15%</option>
+<option value="low">Từ 5% - 10%</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Sorting Mode -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">sort</span> Sắp xếp theo
+          </label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface rounded-xl px-3.5 py-2.5 font-label-md text-label-md appearance-none focus:outline-none focus:ring-2 focus:ring-primary/20">
+<option selected="" value="popular">Phổ biến nhất</option>
+<option value="cashback_desc">Hoàn tiền cao nhất</option>
+<option value="rating_desc">Được đánh giá tốt nhất</option>
+<option value="near_me">Gần vị trí của bạn nhất</option>
+</select>
+<span class="material-symbols-outlined text-outline absolute right-3 top-2.5 pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Quick Toggles / Fast Checkboxes -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-2">
+<div class="flex flex-wrap items-center gap-space-md">
+<label class="flex items-center gap-2 cursor-pointer select-none font-body-sm text-body-sm text-on-surface">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary" type="checkbox"/>
+<span>Đang có mã giảm giá kèm theo</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer select-none font-body-sm text-body-sm text-on-surface">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary" type="checkbox"/>
+<span>Hoàn tiền tức thì (&lt;24h)</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer select-none font-body-sm text-body-sm text-on-surface">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary" type="checkbox"/>
+<span>Đối tác xác thực 5 sao</span>
+</label>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm">
+          Hiển thị <span class="font-bold text-on-surface">1.250</span> kết quả phù hợp
+        </div>
+</div>
+</div>
+<!-- PARTNER MERCHANTS GRID (3 Columns responsive) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Card 1: Phúc Long -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern trendy Phuc Long tea and coffee store interior in Vietnam, warm aesthetic lighting, barista preparing drinks behind counter, rich colors and clean minimal ambient style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9fCgzvQSiP1923ao8PM-QXpzwEXY3mggSHP1HSGEsQL9vuUYHMAdLyqFNcxuksaQFbepokOWD8ODSsS5ugO2ARCMa1xOdkB8HQBabDRFB1nvUmHptioJt8qwAZ-qgUbauQAQFaengZratvKloPTlCfwlYha7X5cb3D833UZ-LMPJ_IsqDuDAGBm52MYiRCuY-uXWw5HHS69VUBDpM7YS8OqRIFNcfU__NcY-6Ix0Q"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn tiền 15%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">qr_code_scanner</span>
+              In-store QR Pay
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Chuỗi cà phê &amp; trà</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.8</span>
+<span class="text-on-surface-variant">(1.2k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            Phúc Long Coffee &amp; Tea
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">local_offer</span>
+<span>Mã giảm 20.000₫ cho đơn từ 80k</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Toàn quốc</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Nhận hoàn tiền ngay
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Highlands Coffee -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Traditional and contemporary Vietnamese coffee house with freeze drinks and banh mi sandwich on wooden table, lively energetic cafe atmosphere with warm ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3vE-5KyJ3BQK60rQA2yZJmsVLc4ODlLkUMaezj-lchhMF7EUt3cZnVXFOxvq0LkmRQCZcY7po6TZmTjaCE1bJAk4odWYCO3EQJ2J9p-ApTJRevJYSKHHvPajY714drXu65EZasIppthEwi9jUgTrS_s9491xXhticCjLlej6dtwu0KiHksUA4FhZ7nsyHBwCLDfud0WLlSdNG6iRRkTAN0lABiN1pgCDcN6bfVLUT"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 12%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">store</span>
+              300+ chi nhánh
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Cà phê &amp; Bánh mì</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.7</span>
+<span class="text-on-surface-variant">(2.5k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            Highlands Coffee
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Áp dụng thanh toán Luvio QR tại quầy</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Tức thì</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Nhận hoàn tiền ngay
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 3: ShopeeFood -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Courier motorcycle delivery box with delicious Vietnamese street food containers, fast delivery theme, vibrant orange accents and clean photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqgH8auQukIWaHIloKIi0CJvIAYHact0BkS2WmgBl3vWiTsw9xQXtHUfXLSPdKfo3fkv-1TP76Jw3AfBmUklqMnnkadL6d03z_GfosA9_dSI_-2yOhHwD-0q3FeevGILkXAOUxwRR-zo1iZj4P4iKaRhcpyLMxOJEc0jgXFvvrw0a1mcAiuq4XLnFacl46ZdWnKJ2Kj4O4_M73sFttiMVclZvL1Bj_E50BjSpIGhIU"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn tới 18%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">smartphone</span>
+              Giao hàng app
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Giao đồ ăn trực tuyến</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-on-surface-variant">(9.8k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            ShopeeFood
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+<span>Mã freeship 30.000₫ độc quyền Luvio</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Online</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Kích hoạt &amp; Mở app
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 4: GrabFood -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A smartphone showcasing online food delivery app with diverse gourmet lunch bowls, noodles, and refreshing bubble tea, vibrant emerald and clean commercial aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALFSxg6O9D5SMMpGbB0I0nQ2pOeI4rlX0GLEhNEQ9Hm4CcFN6IJOJNFFnuZwgXMNi7kiDuFZGGeR4PHbOZm3unqHiGQ_3IQWOAReJv-5PPLZgNkEfO_oLBDovHRliz1Z6CHe4GXlEFnBopC_UXsEQY8I65tHpHZOgO8xHukNeBdWYX5whuHiOiw55VvRymxoIdD1g59VElbLFHVPkbnSnDiJ58PPSxU7aAvmO55fpb"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 10%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">schedule</span>
+              Hoàn trong 24h
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Đặt món trực tuyến</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.8</span>
+<span class="text-on-surface-variant">(5.1k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            GrabFood
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">redeem</span>
+<span>Tích lũy song song điểm GrabRewards</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Liên kết</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Kích hoạt &amp; Mở app
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 5: Haidilao Hotpot -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Luxury Asian hotpot feast table layout with marbled wagyu beef, steaming broth, fresh seafood and condiments, warm festive ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCIYl_U9nvQotXOA0-zpo85Cf2yN93z9y0DI31KdIopQsWYNQWGDuMz5ZpR5OADOcze5uwGEq7Xr2Y8MVLBF9maHoxwceflrm4EE4BQJBJrdEyb3n0oZzhyxwOFh12ikxQcvJ8GcfS4IuO3txwJv54ocJecAd1f9hdILBoKFXJz-GP-26k0E1Fh701-areq4HkBovyqMhUIluNrwrlEGCHM1Glox_vqamhhiugiqyK"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 8% + Tặng món
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">dinner_dining</span>
+              Lẩu cao cấp
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Nhà hàng cao cấp</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-on-surface-variant">(3.4k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            Haidilao Hotpot Vietnam
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">table_bar</span>
+<span>Đặt bàn qua Luvio &amp; Quét mã hoàn 8%</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Hà Nội &amp; HCM</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-surface-container text-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors shadow-sm text-center">
+            Xem chi tiết
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 6: The Coffee House -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Cozy Scandinavian style Vietnamese coffee workspace with laptops, artisan cold brew glasses, natural sunlight through large glass windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbHjCIYoR-i2HEnSOSjPd1DsdJZY4oISZeXCijiWyy_HfiB3NWLoTp0Z0gIiwVzJrJDTgdcwKHrHou_w-ulyeB0TiEHhQYPD-UA9zLd96eXt0nocJox-ZZcHq84LxIqV8nHONjDhFYSm2cpNzVoI5U8vu-6VwKRYQqzcIKwqsPrvBnbsRi_vFHLrQU1ALM_8WkZ-VQGaGYpjsMxwKixZTvwG_lStc80dpD_zAZl-9p"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 15%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">qr_code_scanner</span>
+              Luvio QR
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Cà phê không gian làm việc</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.7</span>
+<span class="text-on-surface-variant">(1.8k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            The Coffee House
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">military_tech</span>
+<span>Tích lũy điểm BEAN nhân đôi</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">150+ Điểm</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Nhận hoàn tiền ngay
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 7: Golden Gate Group -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Korean BBQ sizzling grill meat platters, Manwah Taiwanese hotpot, premium dining setting with modern sleek interior aesthetics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC8OhOnW6O6nEZVS-98nD6slraTJHRC1Nsl9sxV-Vq1yhoBRKsnZipkcFgHynjHx8owpUHF2D96bSiMvwI5mPVOKxDsWmZbUDn30_Rc5-bC1G8Sr_oQaakOXXBLkK_wxI2KW_2aPwXd7xklncH4cnXRNnGtmLLDii2moqHRnWWFYSWKvYEDatU2CWnUEVzB6WxhWjpbnd2a2yZfd0ATJz-Rr7SuRfCnecZOMyIjlmG"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 10%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">loyalty</span>
+              Manwah, Gogi, Kichi
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Chuỗi ẩm thực lẩu nướng</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.8</span>
+<span class="text-on-surface-variant">(4.2k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            Golden Gate Restaurant Group
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">apartment</span>
+<span>Áp dụng toàn bộ hệ thống 400+ nhà hàng</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Toàn quốc</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Nhận hoàn tiền ngay
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 8: KFC Vietnam -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Crispy golden fried chicken bucket meal with burgers and french fries on vibrant red modern backdrop, studio commercial photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAREvg7T5Z7cVwPWlPQsjVSaA7fGBhxF4jlCEQoXw8VgZ4CBWTWRq0rRYIW7pRNwF83PcfGGN4sAL68gLB00fne2a7ETwtbFqVdpfZOLlPvn5Bt8w3p9mFKfA-6yuGNHApRf-chHmW5lc4qzfW5OEXsP8MnyIbGd0KwLmAJKqDKQBZ7XjuYmTERBayWCPWW4xExrWYU5SE4fi2mUBP452hllBx9wUBfP7Plnk6ZHoGG"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 12%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">fastfood</span>
+              Fastfood &amp; Gà rán
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Thức ăn nhanh</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.6</span>
+<span class="text-on-surface-variant">(3.1k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            KFC Vietnam
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">confirmation_number</span>
+<span>Voucher combo độc quyền Luvio giảm 35%</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">QR &amp; Delivery</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-primary text-on-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+            Nhận hoàn tiền ngay
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+<!-- Card 9: Pizza 4P's -->
+<article class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+<div class="flex flex-col gap-space-sm">
+<div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Artisanal wood-fired pizza with homemade fresh burrata cheese and fresh herbs, elegant minimalist restaurant tableware, warm moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUszv5Qkc6wpF8fc0N4al4pqX_BFcYxyf1mq_-zGyyWUWoCexolXzqTx7nAKUtg7Keml5UXmjCnsBzjUCWSPVIts1G6_aK6DlKB6G7k_4ox_N1MUns1UgxFm858L09kb2nDLj9zr_S-Gs8TMOML3GMMtEDdFT3FRj-YctXGRYs5sVH6YWn1cThWxJDRCZBGObVUei2ls43vMmU2-EZ1i1xjUV1toBPEOG5A8erfc6c"/>
+<div class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md font-bold shadow-md">
+              Hoàn 7%
+            </div>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">eco</span>
+              Pizza thủ công
+            </div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-primary font-label-sm text-label-sm uppercase tracking-wide bg-surface-container-low px-2 py-0.5 rounded">Ẩm thực thủ công cao cấp</span>
+<div class="flex items-center gap-1 text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-amber-500 fill-current">star</span>
+<span class="font-bold">4.9</span>
+<span class="text-on-surface-variant">(6.8k)</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">
+            Pizza 4P's
+          </h3>
+<div class="p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">workspace_premium</span>
+<span>Trải nghiệm ẩm thực bền vững &amp; Cheese bar</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">In-store</span>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-2">
+<button class="flex-1 py-2.5 bg-surface-container text-primary rounded-xl font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors shadow-sm text-center">
+            Xem chi tiết
+          </button>
+<button aria-label="Lưu vào danh sách" class="p-2.5 bg-surface-container-low text-on-surface hover:text-primary rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- EXCLUSIVE FOOD VOUCHERS & COUPONS SECTION -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1280px] mx-auto px-gutter flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Ưu đãi kép</span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+            Mã Giảm Giá &amp; E-Voucher Ẩm Thực Hot Nhất
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Kết hợp mã giảm giá độc quyền cùng % hoàn tiền ví Luvio để tối đa hóa số tiền tiết kiệm mỗi bữa ăn.
+          </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:underline" href="#">
+<span>Xem tất cả 145+ voucher</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Coupon Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Voucher 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-3 -top-3 w-16 h-16 bg-primary/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center font-headline-sm text-primary font-bold">
+                PL
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Phúc Long Coffee &amp; Tea</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Đơn từ 100.000₫</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-bold">
+              -30.000₫
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Giảm trực tiếp 30k trên hóa đơn tại quầy khi thanh toán quét QR qua ứng dụng Luvio.
+          </p>
+<div class="flex items-center justify-between bg-surface-container-low px-3 py-2 rounded-xl">
+<span class="font-mono text-primary font-bold text-[14px]">LUVIOPL30K</span>
+<button class="text-primary hover:text-primary-container font-label-sm text-label-sm font-bold flex items-center gap-1 transition-colors" onclick="navigator.clipboard.writeText('LUVIOPL30K'); this.innerText='Đã sao chép'; setTimeout(()=&gt;this.innerText='Sao chép mã', 2000)">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Sao chép mã</span>
+</button>
+</div>
+</div>
+<!-- Voucher 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-3 -top-3 w-16 h-16 bg-secondary/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center font-headline-sm text-tertiary font-bold">
+                GF
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">GrabFood Delivery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Áp dụng mọi đơn</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-tertiary/10 text-tertiary font-label-sm text-label-sm font-bold">
+              Hoàn 25K
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Nhận thêm 25.000₫ tiền hoàn trực tiếp vào Ví Luvio cho đơn đồ ăn trưa từ 11:00 - 13:30.
+          </p>
+<div class="flex items-center justify-between bg-surface-container-low px-3 py-2 rounded-xl">
+<span class="font-mono text-primary font-bold text-[14px]">LUVGRAB25K</span>
+<button class="text-primary hover:text-primary-container font-label-sm text-label-sm font-bold flex items-center gap-1 transition-colors" onclick="navigator.clipboard.writeText('LUVGRAB25K'); this.innerText='Đã sao chép'; setTimeout(()=&gt;this.innerText='Sao chép mã', 2000)">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Sao chép mã</span>
+</button>
+</div>
+</div>
+<!-- Voucher 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-3 -top-3 w-16 h-16 bg-tertiary/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center font-headline-sm text-secondary font-bold">
+                GG
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Golden Gate Buffet</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Manwah &amp; Gogi</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm font-bold">
+              Tặng 100K
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            E-Voucher tặng 100.000₫ cho bàn từ 4 khách khi thanh toán liên kết trực tiếp ví Luvio Pay.
+          </p>
+<div class="flex items-center justify-between bg-surface-container-low px-3 py-2 rounded-xl">
+<span class="font-mono text-primary font-bold text-[14px]">LUVIOGOLD100</span>
+<button class="text-primary hover:text-primary-container font-label-sm text-label-sm font-bold flex items-center gap-1 transition-colors" onclick="navigator.clipboard.writeText('LUVIOGOLD100'); this.innerText='Đã sao chép'; setTimeout(()=&gt;this.innerText='Sao chép mã', 2000)">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Sao chép mã</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP-BY-STEP CASHBACK GUIDE SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-xl">
+<div class="bg-surface-container-lowest rounded-3xl p-space-md sm:p-space-xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-2">
+<span class="px-3 py-1 bg-surface-container text-primary rounded-full font-label-sm text-label-sm uppercase font-bold tracking-wider">
+          Đơn Giản &amp; Minh Bạch
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Cách Nhận Hoàn Tiền Khi Đi Ăn Uống Cùng Luvio
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Chỉ với 3 bước chạm trên màn hình, bạn luôn được nhận lại một phần hóa đơn ăn uống mà không mất thêm bất kỳ chi phí nào.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center gap-space-sm p-4 rounded-2xl bg-surface-container-low/50 relative">
+<div class="w-14 h-14 rounded-full bg-primary text-on-primary font-headline-sm flex items-center justify-center font-bold shadow-md shadow-primary/20">
+            1
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            Chọn Nhà Hàng Yêu Thích
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Mở app Luvio, duyệt danh sách hơn 1.200+ địa điểm ăn uống, nhà hàng lẩu nướng, quán cafe hoặc dịch vụ giao tận nơi.
+          </p>
+<div class="pt-2 text-primary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">travel_explore</span>
+            Tìm kiếm theo quận huyện
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center gap-space-sm p-4 rounded-2xl bg-surface-container-low/50 relative">
+<div class="w-14 h-14 rounded-full bg-secondary text-on-secondary font-headline-sm flex items-center justify-center font-bold shadow-md shadow-secondary/20">
+            2
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            Quét QR Hoặc Bấm Mở App
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Khi ăn tại quán, quét mã Luvio QR tại quầy thanh toán. Hoặc bấm nút chuyển tiếp để đặt đơn trực tiếp qua ShopeeFood/GrabFood.
+          </p>
+<div class="pt-2 text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">qr_code_2</span>
+            Ghi nhận đơn tự động
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center gap-space-sm p-4 rounded-2xl bg-surface-container-low/50 relative">
+<div class="w-14 h-14 rounded-full bg-tertiary text-on-tertiary font-headline-sm flex items-center justify-center font-bold shadow-md shadow-tertiary/20">
+            3
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">
+            Nhận Tiền &amp; Rút Về Ngân Hàng
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Tiền hoàn tự động cộng vào Ví Luvio trong vòng 1 - 24 giờ. Rút trực tiếp về tài khoản mọi ngân hàng tại Việt Nam 24/7.
+          </p>
+<div class="pt-2 text-tertiary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+            Miễn 100% phí chuyển khoản
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- PAGINATION & MERCHANT PARTNER CALLOUT -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter pb-space-xl flex flex-col gap-space-xl">
+<!-- Pagination -->
+<div class="flex items-center justify-center gap-2">
+<button aria-label="Trang trước" class="w-10 h-10 rounded-xl bg-surface-container-lowest text-outline hover:text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm">
+        1
+      </button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors shadow-sm">
+        2
+      </button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors shadow-sm">
+        3
+      </button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors shadow-sm">
+        4
+      </button>
+<span class="px-2 text-outline font-bold">...</span>
+<button class="w-10 h-10 rounded-xl bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-semibold transition-colors shadow-sm">
+        18
+      </button>
+<button aria-label="Trang tiếp theo" class="w-10 h-10 rounded-xl bg-surface-container-lowest text-outline hover:text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+<!-- Merchant Partnership Registration Banner -->
+<div class="w-full bg-gradient-to-r from-surface-container-high via-surface-container-lowest to-surface-container-low rounded-2xl p-space-md sm:p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-[26px]">storefront</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            Bạn là chủ nhà hàng, quán cà phê hoặc chuỗi ẩm thực?
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Đưa thương hiệu của bạn lên Luvio để tiếp cận ngay 1.000.000+ thực khách yêu thích ăn uống &amp; tăng trưởng doanh thu vượt bậc.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0 w-full md:w-auto">
+<button class="w-full md:w-auto px-6 py-2.5 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shadow-sm text-center">
+          Đăng ký đối tác Merchant
+        </button>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface mt-auto"><div class="max-w-[1280px] mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-lg mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md pr-0 lg:pr-space-lg"><div class="flex items-center gap-space-sm"><img alt="Luvio Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WoSeYbWns-pmZ_z556mIgcdGhBSbBdgYcdhQMDs6iAG4LglNt2eJ5ihxGITqYo4bu_H5bkc59qNIHMB1vfY1QUy58_-nsHWrUAPrfP37sKGGtgncWnnBZfnbKbq_h4KYYz-72dtXOyEMD53Uj0XPLWcDoXYQPNhoZahuPENvEEWlIFk77qJrJynm8ERi6Heg20YLXcWZPm4FL0qHT6BFRdC2tIX9ckGpb-E_kcg9MA1Q"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Luvio</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Nền tảng mua sắm hoàn tiền thông minh hàng đầu. Tích lũy tiền hoàn tự động từ hàng nghìn thương hiệu đối tác uy tín trong nước và quốc tế.</p><div class="flex flex-col gap-space-xs mt-space-xs"><span class="font-label-md text-label-md text-on-surface font-semibold">Đăng ký nhận siêu ưu đãi</span><div class="flex items-center gap-space-xs max-w-sm"><input class="bg-surface-container-lowest text-on-surface placeholder:text-outline px-3.5 py-2 rounded-lg font-body-sm text-body-sm flex-1 focus:outline-none focus:ring-2 focus:ring-primary/20" placeholder="Nhập email của bạn..." type="email"/><button class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-primary-container transition-colors shrink-0" type="button">Đăng ký</button></div></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface font-bold">Về Luvio</h3><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Giới thiệu công ty</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Cơ chế hoạt động</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Cơ hội nghề nghiệp</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Tin tức &amp; Báo chí</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface font-bold">Hỗ trợ khách hàng</h3><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Trung tâm trợ giúp</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Hướng dẫn rút tiền hoàn</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Chính sách bảo mật</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Điều khoản dịch vụ</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-label-lg text-label-lg text-on-surface font-bold">Dành cho đối tác</h3><ul class="flex flex-col gap-space-xs mb-space-sm"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Đăng ký người bán</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Chương trình Affiliate</a></li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors"><a href="#">Cổng đối tác Merchant</a></li></ul><span class="font-label-md text-label-md text-on-surface font-semibold">Kết nối với chúng tôi</span><div class="flex items-center gap-space-sm text-on-surface-variant"><span class="material-symbols-outlined text-[20px] hover:text-primary transition-colors cursor-pointer">public</span><span class="material-symbols-outlined text-[20px] hover:text-primary transition-colors cursor-pointer">forum</span><span class="material-symbols-outlined text-[20px] hover:text-primary transition-colors cursor-pointer">alternate_email</span></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 Luvio Cashback Platform. Bảo lưu mọi quyền.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">Quy chế hoạt động</a><a class="hover:text-on-surface transition-colors" href="#">Chính sách hoàn tiền</a><a class="hover:text-on-surface transition-colors" href="#">Bảo mật thanh toán</a></div></div></div></footer></body></html>

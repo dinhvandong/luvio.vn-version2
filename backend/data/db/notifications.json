@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "notif_1793971420957_2ukb",
+    "userId": "usr_shopper",
+    "title": "Đơn hàng #ORD-SHO-26600 đã ghi nhận cashback!",
+    "message": "Bạn được tích lũy +150.000₫ hoàn tiền từ Shopee.",
+    "channel": "IN_APP",
+    "type": "ORDER_CASHBACK",
+    "isRead": false,
+    "metadata": {
+      "orderId": "ORD-SHO-26600",
+      "amount": 150000
+    },
+    "createdAt": "2026-11-06T13:23:40.957Z",
+    "updatedAt": "2026-11-06T13:23:40.957Z"
+  },
+  {
+    "_id": "notif_1793971420958_hhwz",
+    "userId": "usr_referrer",
+    "title": "Hoa hồng giới thiệu mới từ bạn bè!",
+    "message": "Bạn nhận được +30.000₫ hoa hồng trọn đời từ đơn #ORD-SHO-26600.",
+    "channel": "IN_APP",
+    "type": "REFERRAL_BONUS",
+    "isRead": false,
+    "metadata": {
+      "orderId": "ORD-SHO-26600",
+      "amount": 30000
+    },
+    "createdAt": "2026-11-06T13:23:40.958Z",
+    "updatedAt": "2026-11-06T13:23:40.958Z"
+  },
+  {
+    "_id": "notif_1793971753043_6q7h",
+    "userId": "usr_shopper",
+    "title": "Đơn hàng #ORD-HIG-77564 đã ghi nhận cashback!",
+    "message": "Bạn được tích lũy +100.000₫ hoàn tiền từ Highlands Coffee.",
+    "channel": "IN_APP",
+    "type": "ORDER_CASHBACK",
+    "isRead": false,
+    "metadata": {
+      "orderId": "ORD-HIG-77564",
+      "amount": 100000
+    },
+    "createdAt": "2026-11-06T13:29:13.043Z",
+    "updatedAt": "2026-11-06T13:29:13.043Z"
+  },
+  {
+    "_id": "notif_1793971753044_tpms",
+    "userId": "usr_referrer",
+    "title": "Hoa hồng giới thiệu mới từ bạn bè!",
+    "message": "Bạn nhận được +20.000₫ hoa hồng trọn đời từ đơn #ORD-HIG-77564.",
+    "channel": "IN_APP",
+    "type": "REFERRAL_BONUS",
+    "isRead": false,
+    "metadata": {
+      "orderId": "ORD-HIG-77564",
+      "amount": 20000
+    },
+    "createdAt": "2026-11-06T13:29:13.044Z",
+    "updatedAt": "2026-11-06T13:29:13.044Z"
+  },
+  {
+    "_id": "notif_1793973220541_gde8",
+    "userId": "usr_shopper",
+    "title": "Đơn hàng #TEST-ORD-2026-999 đã ghi nhận cashback!",
+    "message": "Bạn được tích lũy +25.000₫ hoàn tiền từ Shopee.",
+    "channel": "IN_APP",
+    "type": "ORDER_CASHBACK",
+    "isRead": false,
+    "metadata": {
+      "orderId": "TEST-ORD-2026-999",
+      "amount": 25000
+    },
+    "createdAt": "2026-11-06T13:53:40.541Z",
+    "updatedAt": "2026-11-06T13:53:40.541Z"
+  },
+  {
+    "_id": "notif_1793973220542_mq4p",
+    "userId": "usr_referrer",
+    "title": "Hoa hồng giới thiệu mới từ bạn bè!",
+    "message": "Bạn nhận được +5.000₫ hoa hồng trọn đời từ đơn #TEST-ORD-2026-999.",
+    "channel": "IN_APP",
+    "type": "REFERRAL_BONUS",
+    "isRead": false,
+    "metadata": {
+      "orderId": "TEST-ORD-2026-999",
+      "amount": 5000
+    },
+    "createdAt": "2026-11-06T13:53:40.542Z",
+    "updatedAt": "2026-11-06T13:53:40.542Z"
+  }
+]

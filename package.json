@@ -1,0 +1,27 @@
+{
+  "name": "luvio-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "frontend_client",
+    "frontend_admin",
+    "frontend_merchant"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev": "npm run dev --workspace=luvio-frontend-admin",
+    "start": "npm run start --workspace=luvio-frontend-admin",
+    "dev:backend": "npm run dev --workspace=luvio-backend",
+    "dev:client": "npm run dev --workspace=luvio-frontend-client",
+    "dev:admin": "npm run dev --workspace=luvio-frontend-admin",
+    "dev:merchant": "npm run dev --workspace=luvio-frontend-merchant",
+    "start:backend": "npm run start --workspace=luvio-backend",
+    "start:client": "npm run start --workspace=luvio-frontend-client",
+    "start:admin": "npm run start --workspace=luvio-frontend-admin",
+    "start:merchant": "npm run start --workspace=luvio-frontend-merchant",
+    "lint": "npm run lint --workspace=luvio-backend && npm run lint --workspace=luvio-frontend-client && npm run lint --workspace=luvio-frontend-admin && npm run lint --workspace=luvio-frontend-merchant",
+    "build": "npm run build --workspace=luvio-frontend-client && npm run build --workspace=luvio-frontend-admin && npm run build --workspace=luvio-frontend-merchant",
+    "clean": "npm run clean --workspace=luvio-frontend-client && npm run clean --workspace=luvio-frontend-admin && npm run clean --workspace=luvio-frontend-merchant"
+  }
+}

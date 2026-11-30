@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix Remix Luvio - Nền Tảng Mua Sắm Hoàn Tiền \u0026 Giới Thiệu Thông Minh",
+  "description": "Luvio là nền tảng mua sắm thông minh kết hợp hoàn tiền (cashback), ưu đãi thương mại, đối soát giao dịch và chương trình giới thiệu hoa hồng trọn đời.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

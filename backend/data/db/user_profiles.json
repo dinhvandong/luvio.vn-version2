@@ -1,0 +1,103 @@
+[
+  {
+    "_id": "usr_shopper",
+    "email": "user@luvio.vn",
+    "fullName": "Nguyễn Thu Hà",
+    "phone": "0912345678",
+    "role": "customer",
+    "referralCode": "HA_LUVIO",
+    "kycTier": "tier2_id_card",
+    "kycDetails": {
+      "idNumber": "001298012345",
+      "idType": "CCCD",
+      "verifiedAt": "2026-02-01T10:00:00Z"
+    },
+    "bankAccounts": [
+      {
+        "bankCode": "VCB",
+        "bankName": "Vietcombank",
+        "accountNumber": "0071001234567",
+        "accountName": "NGUYEN THU HA",
+        "isDefault": true,
+        "verified": true
+      }
+    ],
+    "createdAt": "2026-01-15T08:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.693Z"
+  },
+  {
+    "_id": "usr_referrer",
+    "email": "referrer@luvio.vn",
+    "fullName": "Trần Minh Đức",
+    "phone": "0987654321",
+    "role": "affiliate_partner",
+    "referralCode": "DUC_KOL",
+    "kycTier": "tier2_id_card",
+    "bankAccounts": [
+      {
+        "bankCode": "TCB",
+        "bankName": "Techcombank",
+        "accountNumber": "19034567891011",
+        "accountName": "TRAN MINH DUC",
+        "isDefault": true,
+        "verified": true
+      }
+    ],
+    "createdAt": "2025-11-20T10:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "usr_merchant",
+    "email": "merchant@luvio.vn",
+    "fullName": "Lê Hoàng Nam",
+    "phone": "0901239876",
+    "role": "merchant_owner",
+    "referralCode": "HIGHLANDS_VIP",
+    "kycTier": "tier3_enterprise",
+    "bankAccounts": [
+      {
+        "bankCode": "MB",
+        "bankName": "MB Bank",
+        "accountNumber": "888899990000",
+        "accountName": "CTY CA PHE HIGHLANDS",
+        "isDefault": true,
+        "verified": true
+      }
+    ],
+    "createdAt": "2025-08-10T09:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  },
+  {
+    "_id": "usr_sale",
+    "email": "sale@luvio.vn",
+    "fullName": "Đặng Quốc Huy",
+    "phone": "0933221100",
+    "role": "sale",
+    "referralCode": "SALE_HUY",
+    "kycTier": "tier2_id_card",
+    "bankAccounts": [
+      {
+        "bankCode": "ACB",
+        "bankName": "ACB Bank",
+        "accountNumber": "246813579",
+        "accountName": "DANG QUOC HUY",
+        "isDefault": true,
+        "verified": true
+      }
+    ],
+    "createdAt": "2026-01-05T09:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  },
+  {
+    "_id": "usr_admin",
+    "email": "admin@luvio.vn",
+    "fullName": "Quản Trị Viên Luvio",
+    "phone": "0999888777",
+    "role": "admin",
+    "referralCode": "LUVIO_ADMIN",
+    "kycTier": "tier3_enterprise",
+    "bankAccounts": [],
+    "createdAt": "2025-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  }
+]

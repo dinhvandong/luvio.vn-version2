@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "led_1",
+    "userId": "usr_shopper",
+    "type": "CASHBACK_AVAILABLE",
+    "amount": 367500,
+    "balanceAfter": 367500,
+    "referenceId": "ORD-SHP-88421",
+    "description": "Hoàn tiền đơn hàng Shopee đã sẵn sàng rút",
+    "createdAt": "2026-10-25T09:00:00Z"
+  },
+  {
+    "_id": "led_2",
+    "userId": "usr_referrer",
+    "type": "REFERRAL_BONUS",
+    "amount": 24500,
+    "balanceAfter": 1250000,
+    "referenceId": "ORD-SHP-88421",
+    "description": "Hoa hồng giới thiệu từ bạn bè phát sinh đơn Shopee",
+    "createdAt": "2026-10-25T09:00:00Z"
+  },
+  {
+    "_id": "led_welcome_1793353085785",
+    "userId": "usr_1793353085785",
+    "type": "CASHBACK_AVAILABLE",
+    "amount": 50000,
+    "balanceAfter": 50000,
+    "referenceId": "BONUS-WELCOME",
+    "description": "Thưởng 50.000₫ chào mừng thành viên mới Luvio",
+    "createdAt": "2026-10-30T09:38:05.785Z",
+    "updatedAt": "2026-10-30T09:38:05.785Z"
+  },
+  {
+    "_id": "led_1793353091449",
+    "userId": "usr_1793353085785",
+    "type": "CASHBACK_PENDING",
+    "amount": 24000,
+    "balanceAfter": 24000,
+    "referenceId": "ORD-PL-12345",
+    "description": "Ghi nhận hoàn tiền dự kiến đơn Shopee #ORD-PL-12345",
+    "createdAt": "2026-10-30T09:38:11.449Z",
+    "updatedAt": "2026-10-30T09:38:11.449Z"
+  }
+]

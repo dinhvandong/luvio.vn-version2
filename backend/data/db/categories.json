@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "cat_food",
+    "id": "an-uong",
+    "name": "Ăn uống",
+    "iconName": "Utensils",
+    "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=200&auto=format&fit=crop&q=80",
+    "count": 1420
+  },
+  {
+    "_id": "cat_shopping",
+    "id": "mua-sam",
+    "name": "Mua sắm",
+    "iconName": "ShoppingBag",
+    "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=200&auto=format&fit=crop&q=80",
+    "count": 3250
+  },
+  {
+    "_id": "cat_travel",
+    "id": "du-lich",
+    "name": "Du lịch",
+    "iconName": "Plane",
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=200&auto=format&fit=crop&q=80",
+    "count": 860
+  },
+  {
+    "_id": "cat_supermarket",
+    "id": "sieu-thi",
+    "name": "Siêu thị",
+    "iconName": "Store",
+    "imageUrl": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=200&auto=format&fit=crop&q=80",
+    "count": 910
+  },
+  {
+    "_id": "cat_electronics",
+    "id": "dien-tu",
+    "name": "Điện tử",
+    "iconName": "Laptop",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=200&auto=format&fit=crop&q=80",
+    "count": 1840
+  },
+  {
+    "_id": "cat_fashion",
+    "id": "thoi-trang",
+    "name": "Thời trang",
+    "iconName": "Shirt",
+    "imageUrl": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=200&auto=format&fit=crop&q=80",
+    "count": 2400
+  },
+  {
+    "_id": "cat_baby",
+    "id": "me-be",
+    "name": "Mẹ & bé",
+    "iconName": "Baby",
+    "imageUrl": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=200&auto=format&fit=crop&q=80",
+    "count": 650
+  },
+  {
+    "_id": "cat_education",
+    "id": "giao-duc",
+    "name": "Giáo dục",
+    "iconName": "GraduationCap",
+    "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=200&auto=format&fit=crop&q=80",
+    "count": 480
+  },
+  {
+    "_id": "cat_health",
+    "id": "suc-khoe",
+    "name": "Sức khỏe",
+    "iconName": "HeartPulse",
+    "imageUrl": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=200&auto=format&fit=crop&q=80",
+    "count": 720
+  },
+  {
+    "_id": "cat_entertainment",
+    "id": "giai-tri",
+    "name": "Giải trí",
+    "iconName": "Gamepad2",
+    "imageUrl": "https://images.unsplash.com/photo-1612287232050-63bf01ecf156?w=200&auto=format&fit=crop&q=80",
+    "count": 590
+  }
+]

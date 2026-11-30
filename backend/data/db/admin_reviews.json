@@ -1,0 +1,39 @@
+[
+  {
+    "id": "REV-01",
+    "userName": "Nguyễn Văn An",
+    "partnerName": "Shopee Vietnam",
+    "rating": 5,
+    "comment": "Hoàn tiền cực nhanh và chuẩn, rút về tài khoản Vietcombank sau 2 tiếng là tiền về.",
+    "createdAt": "06/11/2026 11:00:00",
+    "status": "APPROVED",
+    "orderValue": 1850000,
+    "_id": "REV-01",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "REV-02",
+    "userName": "Trần Thị Bích Ngọc",
+    "partnerName": "TikTok Shop Vietnam",
+    "rating": 5,
+    "comment": "Luvio hỗ trợ ticket rất nhiệt tình, giải quyết ngay trong buổi sáng. Đánh giá 5 sao!",
+    "createdAt": "06/11/2026 12:10:00",
+    "status": "APPROVED",
+    "orderValue": 620000,
+    "_id": "REV-02",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "REV-03",
+    "userName": "Ẩn danh spam",
+    "partnerName": "FPT Shop",
+    "rating": 1,
+    "comment": "Vào nhóm tele xxx kiếm tiền nhanh 500k/ngày link t.me/lừa_đảo_001...",
+    "createdAt": "06/11/2026 09:20:00",
+    "status": "PENDING",
+    "orderValue": 0,
+    "moderatorNote": "Spam link độc hại lừa đảo Telegram",
+    "_id": "REV-03",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  }
+]

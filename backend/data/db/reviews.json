@@ -1,0 +1,125 @@
+[
+  {
+    "_id": "rev_1",
+    "orderId": "ORD-SHP-88421",
+    "productId": "prod_macbook_pro",
+    "productName": "MacBook Pro M3 Max 16-inch 36GB/1TB",
+    "merchantSlug": "shopee",
+    "merchantName": "Shopee Mall",
+    "userId": "usr_shopper",
+    "userName": "Nguyễn Thu Hà",
+    "userEmail": "user@luvio.vn",
+    "rating": 5,
+    "tags": [
+      "Giao hàng siêu nhanh",
+      "Chính hãng 100%",
+      "Hoàn tiền tức thì"
+    ],
+    "comment": "Máy nguyên seal chính hãng Apple, hoàn tiền Luvio cộng 367.500₫ vào ví ngay trong ngày! Rất hài lòng với dịch vụ.",
+    "status": "approved",
+    "createdAt": "2026-10-26T10:15:00Z",
+    "reviewedAt": "2026-10-26T11:00:00Z",
+    "reviewedBy": "Quản Trị Viên Luvio"
+  },
+  {
+    "_id": "rev_2",
+    "orderId": "ORD-GRB-33104",
+    "productId": "prod_phuc_long_milktea",
+    "productName": "Trà Sữa Phúc Long Truyền Thống Đậm Vị (Size L)",
+    "merchantSlug": "phuc-long",
+    "merchantName": "Phúc Long Coffee & Tea",
+    "userId": "usr_referrer",
+    "userName": "Trần Minh Đức",
+    "userEmail": "referrer@luvio.vn",
+    "rating": 5,
+    "tags": [
+      "Đúng mô tả sản phẩm",
+      "Đóng gói cẩn thận",
+      "Nhân viên nhiệt tình"
+    ],
+    "comment": "Trà đậm thơm, giao tới vẫn còn nguyên đá lạnh giòn. Quét mã VietQR Luvio được hoàn 15% ngay tại quầy.",
+    "status": "approved",
+    "createdAt": "2026-10-27T14:30:00Z",
+    "reviewedAt": "2026-10-27T15:00:00Z",
+    "reviewedBy": "Quản Trị Viên Luvio"
+  },
+  {
+    "_id": "rev_3",
+    "orderId": "ORD-LZD-99120",
+    "productId": "prod_nike_air_pegasus",
+    "productName": "Giày Chạy Bộ Nam Nike Air Zoom Pegasus 40",
+    "merchantSlug": "lazada",
+    "merchantName": "Lazada LazMall",
+    "userId": "usr_shopper",
+    "userName": "Lê Hoàng Nam",
+    "userEmail": "merchant@luvio.vn",
+    "rating": 4,
+    "tags": [
+      "Chất lượng vượt trội",
+      "Mức giá hợp lý"
+    ],
+    "comment": "Giày êm chân, hàng LazMall chuẩn. Đóng gói hộp hơi móp nhẹ do vận chuyển nhưng sản phẩm bên trong hoàn hảo.",
+    "status": "approved",
+    "createdAt": "2026-10-28T09:20:00Z",
+    "reviewedAt": "2026-10-28T10:00:00Z",
+    "reviewedBy": "Quản Trị Viên Luvio"
+  },
+  {
+    "_id": "rev_4",
+    "orderId": "ORD-HL-55219",
+    "productId": "prod_highlands_freeze",
+    "productName": "Freeze Trà Xanh Highlands Coffee Cỡ Lớn",
+    "merchantSlug": "highlands-coffee",
+    "merchantName": "Highlands Coffee",
+    "userId": "usr_shopper",
+    "userName": "Hoàng Hải Yến",
+    "userEmail": "haiyen@gmail.com",
+    "rating": 5,
+    "tags": [
+      "Hoàn tiền tức thì 24/7",
+      "Nhân viên nhiệt tình",
+      "Giao hàng siêu nhanh"
+    ],
+    "comment": "Vừa thanh toán quét mã VietQR là nhận thông báo hoàn tiền về ví Luvio ngay lập tức! Uống Freeze trà xanh thạch giòn rất ngon.",
+    "status": "pending",
+    "createdAt": "2026-11-04T08:15:00Z"
+  },
+  {
+    "_id": "rev_5",
+    "orderId": "ORD-LOTTE-77102",
+    "productId": "prod_lotte_korean_snack",
+    "productName": "Hộp Quà Bánh Hàn Quốc Lotte Pie Selection",
+    "merchantSlug": "lotte-mart",
+    "merchantName": "LOTTE Mart",
+    "userId": "usr_referrer",
+    "userName": "Vũ Quốc Anh",
+    "userEmail": "quocanh@gmail.com",
+    "rating": 5,
+    "tags": [
+      "Đóng gói cẩn thận",
+      "Mức giá hợp lý"
+    ],
+    "comment": "Đóng gói bóng khí 3 lớp cẩn thận, bánh date xa thơm ngon. Đang chờ đối soát hoàn tiền để rút về Vietcombank.",
+    "status": "pending",
+    "createdAt": "2026-11-04T09:30:00Z"
+  },
+  {
+    "_id": "rev_6",
+    "orderId": "ORD-SPAM-11002",
+    "productId": "prod_macbook_pro",
+    "productName": "MacBook Pro M3 Max 16-inch",
+    "merchantSlug": "shopee",
+    "merchantName": "Shopee Mall",
+    "userId": "usr_guest_spam",
+    "userName": "User 88219",
+    "userEmail": "spam@bot.net",
+    "rating": 1,
+    "tags": [],
+    "comment": "Quảng cáo mua sim giá rẻ lh 0999999999 website lừa đảo chấm com",
+    "status": "rejected",
+    "adminNote": "Nội dung spam quảng cáo sai quy định cộng đồng",
+    "createdAt": "2026-11-03T16:00:00Z",
+    "reviewedAt": "2026-11-03T16:30:00Z",
+    "reviewedBy": "Quản Trị Viên Luvio"
+  }
+]

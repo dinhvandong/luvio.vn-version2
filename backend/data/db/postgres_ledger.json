@@ -1,0 +1,106 @@
+{
+  "accounts": [
+    {
+      "accountNumber": "1010",
+      "accountName": "Tài khoản Ngân hàng Thanh toán (Vietcombank/MB)",
+      "accountType": "ASSET",
+      "balance": 500000000
+    },
+    {
+      "accountNumber": "1020",
+      "accountName": "Phải thu Đối tác Thương mại (Shopee/Lazada/Tiki/TikTok)",
+      "accountType": "ASSET",
+      "balance": 300000
+    },
+    {
+      "accountNumber": "2010",
+      "accountName": "Phải trả Hoàn tiền Khách hàng (User Cashback Payable)",
+      "accountType": "LIABILITY",
+      "balance": 150000
+    },
+    {
+      "accountNumber": "2020",
+      "accountName": "Phải trả Hoa hồng Giới thiệu Trọn đời (Referral Payable)",
+      "accountType": "LIABILITY",
+      "balance": 30000
+    },
+    {
+      "accountNumber": "2030",
+      "accountName": "Tài khoản Trung gian Payout Rút tiền (Payout Clearing)",
+      "accountType": "LIABILITY",
+      "balance": 0
+    },
+    {
+      "accountNumber": "3010",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Platform Reserve)",
+      "accountType": "EQUITY",
+      "balance": 100010000
+    },
+    {
+      "accountNumber": "4010",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Gross Partner Commission)",
+      "accountType": "REVENUE",
+      "balance": 110000
+    },
+    {
+      "accountNumber": "5010",
+      "accountName": "Chi phí Cổng Thanh toán & SMS Biến đổi (Gateway & SMS Expense)",
+      "accountType": "EXPENSE",
+      "balance": 0
+    }
+  ],
+  "journals": [
+    {
+      "journalId": "jrn_1793971420866_a9m0w",
+      "referenceId": "ORD-SHO-26600",
+      "idempotencyKey": "jrn_accrual_ORD-SHO-26600",
+      "narrative": "[PostgreSQL ACID] Ghi nhận nghĩa vụ phân bổ dòng tiền đơn hàng #ORD-SHO-26600 tại Shopee",
+      "totalAmount": 300000,
+      "lines": [
+        {
+          "accountNumber": "1020",
+          "userId": "usr_shopper",
+          "debit": 300000,
+          "credit": 0,
+          "description": "Phải thu đối tác Shopee từ đơn #ORD-SHO-26600",
+          "id": "line_1793971420903_03b"
+        },
+        {
+          "accountNumber": "2010",
+          "userId": "usr_shopper",
+          "debit": 0,
+          "credit": 150000,
+          "description": "Nghĩa vụ hoàn tiền tạm tính người mua #ORD-SHO-26600",
+          "id": "line_1793971420903_vph"
+        },
+        {
+          "accountNumber": "2020",
+          "userId": "usr_referrer",
+          "debit": 0,
+          "credit": 30000,
+          "description": "Nghĩa vụ hoa hồng người giới thiệu trọn đời #ORD-SHO-26600",
+          "id": "line_1793971420903_tuv"
+        },
+        {
+          "accountNumber": "3010",
+          "debit": 0,
+          "credit": 10000,
+          "description": "Trích lập quỹ dự phòng biến phí thanh toán & SMS #ORD-SHO-26600",
+          "id": "line_1793971420903_g3s"
+        },
+        {
+          "accountNumber": "4010",
+          "debit": 0,
+          "credit": 110000,
+          "description": "Ghi nhận doanh thu hoa hồng ròng giữ lại sàn Luvio #ORD-SHO-26600",
+          "id": "line_1793971420903_tvs"
+        }
+      ],
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "8a1cd096cece644ed6e139f9bdb461ea716c2f481b0990262e16b08762a2688d",
+      "timestamp": "2026-11-06T13:23:40.866Z"
+    }
+  ],
+  "lastHash": "8a1cd096cece644ed6e139f9bdb461ea716c2f481b0990262e16b08762a2688d",
+  "updatedAt": "2026-11-06T13:23:40.903Z"
+}

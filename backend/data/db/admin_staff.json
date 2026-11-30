@@ -1,0 +1,134 @@
+[
+  {
+    "id": "STF-001",
+    "name": "Nguyễn Thành Trung",
+    "email": "trung.nt@luvio.vn",
+    "role": "SUPER_ADMIN",
+    "roleTitle": "Chủ quản hệ thống (Super Admin)",
+    "financialApprovalLimit": 500000000,
+    "permissions": {
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApproveFinancial": true,
+      "canExport": true,
+      "canSuspend": true,
+      "canConfigure": true
+    },
+    "status": "ACTIVE",
+    "lastLogin": "06/11/2026 13:15:22",
+    "_id": "STF-001",
+    "createdAt": "2026-11-30T12:55:20.013Z",
+    "updatedAt": "2026-11-30T12:55:20.013Z"
+  },
+  {
+    "id": "STF-002",
+    "name": "Đặng Mai Phương",
+    "email": "phuong.dm@luvio.vn",
+    "role": "FINANCE",
+    "roleTitle": "Trưởng phòng Tài chính (Finance Lead)",
+    "financialApprovalLimit": 100000000,
+    "permissions": {
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApproveFinancial": true,
+      "canExport": true,
+      "canSuspend": false,
+      "canConfigure": false
+    },
+    "status": "ACTIVE",
+    "lastLogin": "06/11/2026 12:45:00",
+    "_id": "STF-002",
+    "createdAt": "2026-11-30T12:55:20.013Z",
+    "updatedAt": "2026-11-30T12:55:20.013Z"
+  },
+  {
+    "id": "STF-003",
+    "name": "Trần Vũ Hoàng",
+    "email": "hoang.tv@luvio.vn",
+    "role": "RISK_FRAUD",
+    "roleTitle": "Chuyên viên Kiểm soát Rủi ro (Risk & Fraud)",
+    "financialApprovalLimit": 0,
+    "permissions": {
+      "canView": true,
+      "canCreate": false,
+      "canEdit": true,
+      "canApproveFinancial": false,
+      "canExport": true,
+      "canSuspend": true,
+      "canConfigure": false
+    },
+    "status": "ACTIVE",
+    "lastLogin": "06/11/2026 11:30:10",
+    "_id": "STF-003",
+    "createdAt": "2026-11-30T12:55:20.013Z",
+    "updatedAt": "2026-11-30T12:55:20.013Z"
+  },
+  {
+    "id": "STF-004",
+    "name": "Lê Thu Hương",
+    "email": "huong.lt@luvio.vn",
+    "role": "CSKH",
+    "roleTitle": "Chuyên viên CSKH & Khiếu nại (Support)",
+    "financialApprovalLimit": 0,
+    "permissions": {
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApproveFinancial": false,
+      "canExport": false,
+      "canSuspend": false,
+      "canConfigure": false
+    },
+    "status": "ACTIVE",
+    "lastLogin": "06/11/2026 13:00:19",
+    "_id": "STF-004",
+    "createdAt": "2026-11-30T12:55:20.013Z",
+    "updatedAt": "2026-11-30T12:55:20.013Z"
+  },
+  {
+    "id": "STF-005",
+    "name": "Vũ Quốc Bảo",
+    "email": "bao.vq@luvio.vn",
+    "role": "PARTNER_MANAGER",
+    "roleTitle": "Quản lý Đối tác & Chiến dịch (Partner Manager)",
+    "financialApprovalLimit": 0,
+    "permissions": {
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApproveFinancial": false,
+      "canExport": true,
+      "canSuspend": false,
+      "canConfigure": false
+    },
+    "status": "ACTIVE",
+    "lastLogin": "06/11/2026 09:20:44",
+    "_id": "STF-005",
+    "createdAt": "2026-11-30T12:55:20.013Z",
+    "updatedAt": "2026-11-30T12:55:20.013Z"
+  },
+  {
+    "id": "STF-ADMIN",
+    "name": "Quản trị viên mặc định (Admin)",
+    "email": "admin@gmail.com",
+    "role": "SUPER_ADMIN",
+    "roleTitle": "Chủ quản hệ thống mặc định (Super Admin)",
+    "financialApprovalLimit": 500000000,
+    "permissions": {
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApproveFinancial": true,
+      "canExport": true,
+      "canSuspend": true,
+      "canConfigure": true
+    },
+    "status": "ACTIVE",
+    "lastLogin": "13:26:51 30/11/2026",
+    "_id": "STF-ADMIN",
+    "createdAt": "2026-11-30T13:26:35.239Z",
+    "updatedAt": "2026-11-30T13:26:51.710Z"
+  }
+]

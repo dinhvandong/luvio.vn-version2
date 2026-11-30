@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "ctr_shopee",
+    "contractId": "CTR-SHP-2026",
+    "merchantId": "m_shopee",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": "2026-12-31",
+    "partnerGrossRate": 0.1,
+    "customerCashbackRate": 0.05,
+    "referralShareRate": 0.1,
+    "platformMarginRate": 0.04,
+    "variableFeeReserve": 10000,
+    "settlementPeriodDays": 30,
+    "maxCashbackCapVND": 500000,
+    "status": "ACTIVE",
+    "createdAt": "2026-11-06T13:23:31.695Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  },
+  {
+    "_id": "ctr_lazada",
+    "contractId": "CTR-LZD-2026",
+    "merchantId": "m_lazada",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": "2026-12-31",
+    "partnerGrossRate": 0.08,
+    "customerCashbackRate": 0.05,
+    "referralShareRate": 0.1,
+    "platformMarginRate": 0.022,
+    "variableFeeReserve": 8000,
+    "settlementPeriodDays": 25,
+    "maxCashbackCapVND": 300000,
+    "status": "ACTIVE",
+    "createdAt": "2026-11-06T13:23:31.695Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  },
+  {
+    "_id": "ctr_highlands",
+    "contractId": "CTR-HL-2026",
+    "merchantId": "m_highlands",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": "2026-12-31",
+    "partnerGrossRate": 0.2,
+    "customerCashbackRate": 0.15,
+    "referralShareRate": 0.1,
+    "platformMarginRate": 0.035,
+    "variableFeeReserve": 5000,
+    "settlementPeriodDays": 7,
+    "maxCashbackCapVND": 100000,
+    "status": "ACTIVE",
+    "createdAt": "2026-11-06T13:23:31.695Z",
+    "updatedAt": "2026-11-06T13:23:31.695Z"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "brand_apple",
+    "slug": "apple",
+    "name": "Apple",
+    "logo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=120&auto=format&fit=crop&q=80",
+    "country": "Mỹ",
+    "category": "Điện tử",
+    "isVerified": true,
+    "productCount": 145,
+    "description": "Hãng công nghệ hàng đầu thế giới với iPhone, MacBook, iPad và phụ kiện chính hãng.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "brand_nike",
+    "slug": "nike",
+    "name": "Nike",
+    "logo": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=120&auto=format&fit=crop&q=80",
+    "country": "Mỹ",
+    "category": "Thời trang",
+    "isVerified": true,
+    "productCount": 220,
+    "description": "Thương hiệu giày và trang phục thể thao đỉnh cao toàn cầu.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "brand_highlands",
+    "slug": "highlands-coffee",
+    "name": "Highlands Coffee",
+    "logo": "https://www.highlandscoffee.com.vn/vnt_upload/weblink/logo_highlands.png",
+    "country": "Việt Nam",
+    "category": "Ăn uống",
+    "isVerified": true,
+    "productCount": 65,
+    "description": "Chuỗi cà phê danh tiếng Việt Nam, đậm đà vị truyền thống.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "brand_phuclong",
+    "slug": "phuc-long",
+    "name": "Phúc Long Coffee & Tea",
+    "logo": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=120&auto=format&fit=crop&q=80",
+    "country": "Việt Nam",
+    "category": "Ăn uống",
+    "isVerified": true,
+    "productCount": 48,
+    "description": "Thương hiệu trà và cà phê thượng hạng với hương vị đậm đà nguyên bản.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "brand_samsung",
+    "slug": "samsung",
+    "name": "Samsung",
+    "logo": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=120&auto=format&fit=crop&q=80",
+    "country": "Hàn Quốc",
+    "category": "Điện tử",
+    "isVerified": true,
+    "productCount": 180,
+    "description": "Tập đoàn công nghệ điện tử hàng đầu thế giới với dòng Galaxy và TV màn hình lớn.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  },
+  {
+    "_id": "brand_lotte",
+    "slug": "lotte",
+    "name": "LOTTE Mart",
+    "logo": "https://lottemart.vn/media/wysiwyg/logo.png",
+    "country": "Hàn Quốc",
+    "category": "Siêu thị",
+    "isVerified": true,
+    "productCount": 950,
+    "description": "Đại siêu thị Hàn Quốc với hàng hóa tiêu dùng chuẩn chất lượng.",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-06T13:23:31.694Z"
+  }
+]

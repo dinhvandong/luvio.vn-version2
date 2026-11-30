@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ALT-01",
+    "type": "PAYOUT",
+    "title": "2 Yêu cầu rút tiền chờ duyệt (Maker-Checker)",
+    "description": "PAY-77105 (1.500.000 VNĐ) & PAY-77104 (2.000.000 VNĐ) cần phê duyệt độc lập.",
+    "severity": "WARNING",
+    "timestamp": "06/11/2026 11:20:00",
+    "read": false,
+    "targetTab": "payouts",
+    "_id": "ALT-01",
+    "createdAt": "2026-11-30T12:55:20.015Z",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "ALT-02",
+    "type": "RISK",
+    "title": "1 Risk Case mức độ CRITICAL",
+    "description": "Tài khoản USR-88203 bị cảnh báo farm 14 tài khoản F1 cùng địa chỉ IP.",
+    "severity": "DANGER",
+    "timestamp": "06/11/2026 09:30:00",
+    "read": false,
+    "targetTab": "risk",
+    "_id": "ALT-02",
+    "createdAt": "2026-11-30T12:55:20.015Z",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "ALT-03",
+    "type": "RECONCILIATION",
+    "title": "Sai lệch đối soát đợt FPT Shop T10/2026",
+    "description": "Chênh lệch 450.000 VNĐ giữa file đối tác và tracking log Luvio.",
+    "severity": "WARNING",
+    "timestamp": "06/11/2026 08:00:00",
+    "read": false,
+    "targetTab": "reconciliation",
+    "_id": "ALT-03",
+    "createdAt": "2026-11-30T12:55:20.015Z",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "ALT-04",
+    "type": "TICKET",
+    "title": "1 Ticket khiếu nại sắp chạm SLA 6h",
+    "description": "TCK-2026-5501 từ khách hàng Trần Thị Bích Ngọc.",
+    "severity": "WARNING",
+    "timestamp": "06/11/2026 10:00:00",
+    "read": true,
+    "targetTab": "tickets",
+    "_id": "ALT-04",
+    "createdAt": "2026-11-30T12:55:20.015Z",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  }
+]

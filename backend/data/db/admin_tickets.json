@@ -1,0 +1,67 @@
+[
+  {
+    "id": "TCK-5501",
+    "code": "TCK-2026-5501",
+    "senderType": "USER",
+    "senderId": "USR-88202",
+    "senderName": "Trần Thị Bích Ngọc",
+    "category": "WRONG_CASHBACK",
+    "priority": "HIGH",
+    "subject": "Đơn hàng TikTok Shop tính sai % cashback theo chương trình Mega Livestream",
+    "status": "IN_PROGRESS",
+    "slaHoursLeft": 6,
+    "createdAt": "06/11/2026 10:00:00",
+    "assignedStaff": "Lê Thu Hương (CSKH)",
+    "relatedOrderId": "TT-SHOP-441299",
+    "messages": [
+      {
+        "sender": "Trần Thị Bích Ngọc",
+        "isStaff": false,
+        "isInternalNote": false,
+        "text": "Chào Luvio, mình mua đơn hàng mỹ phẩm 620k qua link livestream được báo hoàn 6.5%, nhưng sao trong mục chờ xác nhận chỉ hiển thị tỷ lệ 4% ạ?",
+        "timestamp": "06/11/2026 10:00:00"
+      },
+      {
+        "sender": "Lê Thu Hương (CSKH)",
+        "isStaff": true,
+        "isInternalNote": true,
+        "text": "Đã kiểm tra log webhook TikTok Shop: Do đối tác ban đầu gán sai category tag, hệ thống đã re-calculate lại 40.300 VNĐ (6.5%) tại TX-900820.",
+        "timestamp": "06/11/2026 10:45:00"
+      },
+      {
+        "sender": "Lê Thu Hương (CSKH)",
+        "isStaff": true,
+        "isInternalNote": false,
+        "text": "Chào chị Ngọc, bộ phận kỹ thuật Luvio đã kiểm tra và điều chỉnh lại đúng mức hoàn 6.5% tương đương 40.300 VNĐ cho đơn hàng của chị rồi ạ. Chị kiểm tra lại trong mục Sổ cái cá nhân nhé!",
+        "timestamp": "06/11/2026 11:35:00"
+      }
+    ],
+    "_id": "TCK-5501",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  },
+  {
+    "id": "TCK-5502",
+    "code": "TCK-2026-5502",
+    "senderType": "USER",
+    "senderId": "USR-88204",
+    "senderName": "Phạm Minh Quân",
+    "category": "MISSING_ORDER",
+    "priority": "MEDIUM",
+    "subject": "Mua đơn Highlands Coffee chiều qua chưa thấy hiển thị tracking",
+    "status": "NEW",
+    "slaHoursLeft": 18,
+    "createdAt": "06/11/2026 08:30:00",
+    "assignedStaff": "Lê Thu Hương (CSKH)",
+    "messages": [
+      {
+        "sender": "Phạm Minh Quân",
+        "isStaff": false,
+        "isInternalNote": false,
+        "text": "Em có quét mã Luvio tại Highlands Vincom Bà Triệu lúc 15h hôm qua giá trị 125.000đ mà chưa thấy cập nhật cashback.",
+        "timestamp": "06/11/2026 08:30:00"
+      }
+    ],
+    "_id": "TCK-5502",
+    "updatedAt": "2026-11-30T12:55:20.015Z"
+  }
+]

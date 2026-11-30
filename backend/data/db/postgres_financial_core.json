@@ -1,0 +1,622 @@
+{
+  "accounts": [
+    {
+      "accountNumber": "1010",
+      "accountName": "Tài khoản Ngân hàng Thanh toán (Vietcombank/MB)",
+      "accountType": "ASSET",
+      "balance": 500000000
+    },
+    {
+      "accountNumber": "1020",
+      "accountName": "Phải thu Đối tác Thương mại (Shopee/Lazada/Tiki/TikTok)",
+      "accountType": "ASSET",
+      "balance": 370000
+    },
+    {
+      "accountNumber": "2010",
+      "accountName": "Phải trả Hoàn tiền Khách hàng (User Cashback Payable)",
+      "accountType": "LIABILITY",
+      "balance": 200000
+    },
+    {
+      "accountNumber": "2020",
+      "accountName": "Phải trả Hoa hồng Giới thiệu Trọn đời (Referral Payable)",
+      "accountType": "LIABILITY",
+      "balance": 37000
+    },
+    {
+      "accountNumber": "2030",
+      "accountName": "Tài khoản Trung gian Payout Rút tiền (Payout Clearing)",
+      "accountType": "LIABILITY",
+      "balance": 0
+    },
+    {
+      "accountNumber": "3010",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Platform Reserve)",
+      "accountType": "EQUITY",
+      "balance": 100030000
+    },
+    {
+      "accountNumber": "4010",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Gross Partner Commission)",
+      "accountType": "REVENUE",
+      "balance": 103000
+    },
+    {
+      "accountNumber": "5010",
+      "accountName": "Chi phí Cổng Thanh toán & SMS Biến đổi (Gateway & SMS Expense)",
+      "accountType": "EXPENSE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_00",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #00]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_01",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #01]",
+      "accountType": "ASSET",
+      "balance": 120000
+    },
+    {
+      "accountNumber": "1020_02",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #02]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_03",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #03]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_04",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #04]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_05",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #05]",
+      "accountType": "ASSET",
+      "balance": 50000
+    },
+    {
+      "accountNumber": "1020_06",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #06]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_07",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #07]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_08",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #08]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_09",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #09]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_10",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #10]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_11",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #11]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_12",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #12]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_13",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #13]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_14",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #14]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "1020_15",
+      "accountName": "Phải thu Đối tác Thương mại (Tổng hợp) [Stripe #15]",
+      "accountType": "ASSET",
+      "balance": 0
+    },
+    {
+      "accountNumber": "3010_00",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #00]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_01",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #01]",
+      "accountType": "EQUITY",
+      "balance": 6260000
+    },
+    {
+      "accountNumber": "3010_02",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #02]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_03",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #03]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_04",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #04]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_05",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #05]",
+      "accountType": "EQUITY",
+      "balance": 6260000
+    },
+    {
+      "accountNumber": "3010_06",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #06]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_07",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #07]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_08",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #08]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_09",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #09]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_10",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #10]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_11",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #11]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_12",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #12]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_13",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #13]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_14",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #14]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "3010_15",
+      "accountName": "Quỹ Dự phòng Hoàn trả & Thâm hụt (Tổng hợp) [Stripe #15]",
+      "accountType": "EQUITY",
+      "balance": 6250000
+    },
+    {
+      "accountNumber": "4010_00",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #00]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_01",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #01]",
+      "accountType": "REVENUE",
+      "balance": 23000
+    },
+    {
+      "accountNumber": "4010_02",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #02]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_03",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #03]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_04",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #04]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_05",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #05]",
+      "accountType": "REVENUE",
+      "balance": 10000
+    },
+    {
+      "accountNumber": "4010_06",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #06]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_07",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #07]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_08",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #08]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_09",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #09]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_10",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #10]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_11",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #11]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_12",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #12]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_13",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #13]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_14",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #14]",
+      "accountType": "REVENUE",
+      "balance": 0
+    },
+    {
+      "accountNumber": "4010_15",
+      "accountName": "Doanh thu Hoa hồng Đối tác Gộp (Tổng hợp) [Stripe #15]",
+      "accountType": "REVENUE",
+      "balance": 0
+    }
+  ],
+  "wallets": [
+    {
+      "id": "wal_usr_shopper",
+      "userId": "usr_shopper",
+      "currency": "VND",
+      "availableBalance": 0,
+      "pendingBalance": 125000,
+      "reservedBalance": 0,
+      "version": 2,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-06T13:29:13.013Z",
+      "updatedAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "wal_usr_referrer",
+      "userId": "usr_referrer",
+      "currency": "VND",
+      "availableBalance": 0,
+      "pendingBalance": 25000,
+      "reservedBalance": 0,
+      "version": 2,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-06T13:29:13.043Z",
+      "updatedAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "wal_usr_shopper_01",
+      "userId": "usr_shopper_01",
+      "currency": "VND",
+      "availableBalance": 0,
+      "pendingBalance": 75000,
+      "reservedBalance": 0,
+      "version": 1,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-06T14:07:31.970Z",
+      "updatedAt": "2026-11-06T14:07:31.970Z"
+    },
+    {
+      "id": "wal_usr_referrer_01",
+      "userId": "usr_referrer_01",
+      "currency": "VND",
+      "availableBalance": 0,
+      "pendingBalance": 12000,
+      "reservedBalance": 0,
+      "version": 1,
+      "status": "ACTIVE",
+      "createdAt": "2026-11-06T14:07:31.971Z",
+      "updatedAt": "2026-11-06T14:07:31.970Z"
+    }
+  ],
+  "obligations": [
+    {
+      "id": "obl_1793971753013_53iy",
+      "userId": "usr_shopper",
+      "transactionId": "ORD-HIG-77564",
+      "merchantId": "m_highlands",
+      "amount": 100000,
+      "currency": "VND",
+      "status": "PENDING",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "obl_1793973220544_scop",
+      "userId": "usr_shopper",
+      "transactionId": "TEST-ORD-2026-999",
+      "merchantId": "m_shopee",
+      "amount": 25000,
+      "currency": "VND",
+      "status": "PENDING",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "obl_1793974051970_u984",
+      "userId": "usr_shopper_01",
+      "transactionId": "ORD-DLQ-6148",
+      "merchantId": "m_shopee",
+      "amount": 75000,
+      "currency": "VND",
+      "status": "PENDING",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "ltx_1793971753013_td6l",
+      "referenceType": "PURCHASE_CASHBACK_ACCRUAL",
+      "referenceId": "ORD-HIG-77564",
+      "idempotencyKey": "idemp_ORD-HIG-77564",
+      "currency": "VND",
+      "status": "POSTED",
+      "narrative": "Ghi nhận nghĩa vụ cashback đơn #ORD-HIG-77564 tại Highlands Coffee",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "ltx_1793973220544_go73",
+      "referenceType": "PURCHASE_CASHBACK_ACCRUAL",
+      "referenceId": "TEST-ORD-2026-999",
+      "idempotencyKey": "idemp_TEST-ORD-2026-999",
+      "currency": "VND",
+      "status": "POSTED",
+      "narrative": "Ghi nhận nghĩa vụ cashback đơn #TEST-ORD-2026-999 tại Shopee",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "ltx_1793974051970_d7zq",
+      "referenceType": "PURCHASE_CASHBACK_ACCRUAL",
+      "referenceId": "ORD-DLQ-6148",
+      "idempotencyKey": "idemp_ORD-DLQ-6148",
+      "currency": "VND",
+      "status": "POSTED",
+      "narrative": "Ghi nhận nghĩa vụ cashback đơn #ORD-DLQ-6148 tại Shopee Vietnam",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    }
+  ],
+  "entries": [
+    {
+      "id": "lent_1793971753013_1",
+      "ledgerTransactionId": "ltx_1793971753013_td6l",
+      "accountId": "1020",
+      "accountNumber": "1020",
+      "entryType": "DEBIT",
+      "amount": 200000,
+      "userId": "usr_shopper",
+      "description": "Phải thu đối tác Highlands Coffee đơn #ORD-HIG-77564",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "lent_1793971753013_2",
+      "ledgerTransactionId": "ltx_1793971753013_td6l",
+      "accountId": "2010",
+      "accountNumber": "2010",
+      "entryType": "CREDIT",
+      "amount": 100000,
+      "userId": "usr_shopper",
+      "description": "Nghĩa vụ hoàn tiền tạm tính người mua #ORD-HIG-77564",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "lent_1793971753013_3",
+      "ledgerTransactionId": "ltx_1793971753013_td6l",
+      "accountId": "2020",
+      "accountNumber": "2020",
+      "entryType": "CREDIT",
+      "amount": 20000,
+      "userId": "usr_referrer",
+      "description": "Nghĩa vụ hoa hồng người giới thiệu trọn đời #ORD-HIG-77564",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "lent_1793971753013_4",
+      "ledgerTransactionId": "ltx_1793971753013_td6l",
+      "accountId": "3010",
+      "accountNumber": "3010",
+      "entryType": "CREDIT",
+      "amount": 10000,
+      "description": "Trích lập quỹ dự phòng biến phí thanh toán & SMS #ORD-HIG-77564",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "lent_1793971753013_5",
+      "ledgerTransactionId": "ltx_1793971753013_td6l",
+      "accountId": "4010",
+      "accountNumber": "4010",
+      "entryType": "CREDIT",
+      "amount": 70000,
+      "description": "Doanh thu hoa hồng ròng giữ lại sàn Luvio #ORD-HIG-77564",
+      "createdAt": "2026-11-06T13:29:13.013Z"
+    },
+    {
+      "id": "lent_1793973220544_1",
+      "ledgerTransactionId": "ltx_1793973220544_go73",
+      "accountId": "1020_05",
+      "accountNumber": "1020_05",
+      "entryType": "DEBIT",
+      "amount": 50000,
+      "userId": "usr_shopper",
+      "description": "Phải thu đối tác Shopee đơn #TEST-ORD-2026-999 [1020_05]",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "lent_1793973220544_2",
+      "ledgerTransactionId": "ltx_1793973220544_go73",
+      "accountId": "2010",
+      "accountNumber": "2010",
+      "entryType": "CREDIT",
+      "amount": 25000,
+      "userId": "usr_shopper",
+      "description": "Nghĩa vụ hoàn tiền tạm tính người mua #TEST-ORD-2026-999",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "lent_1793973220544_3",
+      "ledgerTransactionId": "ltx_1793973220544_go73",
+      "accountId": "2020",
+      "accountNumber": "2020",
+      "entryType": "CREDIT",
+      "amount": 5000,
+      "userId": "usr_referrer",
+      "description": "Nghĩa vụ hoa hồng người giới thiệu trọn đời #TEST-ORD-2026-999",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "lent_1793973220544_4",
+      "ledgerTransactionId": "ltx_1793973220544_go73",
+      "accountId": "3010_05",
+      "accountNumber": "3010_05",
+      "entryType": "CREDIT",
+      "amount": 10000,
+      "description": "Trích lập quỹ dự phòng biến phí thanh toán & SMS #TEST-ORD-2026-999 [3010_05]",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "lent_1793973220544_5",
+      "ledgerTransactionId": "ltx_1793973220544_go73",
+      "accountId": "4010_05",
+      "accountNumber": "4010_05",
+      "entryType": "CREDIT",
+      "amount": 10000,
+      "description": "Doanh thu hoa hồng ròng giữ lại sàn Luvio #TEST-ORD-2026-999 [4010_05]",
+      "createdAt": "2026-11-06T13:53:40.544Z"
+    },
+    {
+      "id": "lent_1793974051970_1",
+      "ledgerTransactionId": "ltx_1793974051970_d7zq",
+      "accountId": "1020_01",
+      "accountNumber": "1020_01",
+      "entryType": "DEBIT",
+      "amount": 120000,
+      "userId": "usr_shopper_01",
+      "description": "Phải thu đối tác Shopee Vietnam đơn #ORD-DLQ-6148 [1020_01]",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    },
+    {
+      "id": "lent_1793974051970_2",
+      "ledgerTransactionId": "ltx_1793974051970_d7zq",
+      "accountId": "2010",
+      "accountNumber": "2010",
+      "entryType": "CREDIT",
+      "amount": 75000,
+      "userId": "usr_shopper_01",
+      "description": "Nghĩa vụ hoàn tiền tạm tính người mua #ORD-DLQ-6148",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    },
+    {
+      "id": "lent_1793974051970_3",
+      "ledgerTransactionId": "ltx_1793974051970_d7zq",
+      "accountId": "2020",
+      "accountNumber": "2020",
+      "entryType": "CREDIT",
+      "amount": 12000,
+      "userId": "usr_referrer_01",
+      "description": "Nghĩa vụ hoa hồng người giới thiệu trọn đời #ORD-DLQ-6148",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    },
+    {
+      "id": "lent_1793974051970_4",
+      "ledgerTransactionId": "ltx_1793974051970_d7zq",
+      "accountId": "3010_01",
+      "accountNumber": "3010_01",
+      "entryType": "CREDIT",
+      "amount": 10000,
+      "description": "Trích lập quỹ dự phòng biến phí thanh toán & SMS #ORD-DLQ-6148 [3010_01]",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    },
+    {
+      "id": "lent_1793974051970_5",
+      "ledgerTransactionId": "ltx_1793974051970_d7zq",
+      "accountId": "4010_01",
+      "accountNumber": "4010_01",
+      "entryType": "CREDIT",
+      "amount": 23000,
+      "description": "Doanh thu hoa hồng ròng giữ lại sàn Luvio #ORD-DLQ-6148 [4010_01]",
+      "createdAt": "2026-11-06T14:07:31.970Z"
+    }
+  ],
+  "inboxEvents": [
+    "evt_1793971753011_ceodf",
+    "evt_1793973220535_f6ff8f89",
+    "replay_sim_fail_1793974047271_1793974051970"
+  ],
+  "lastHash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "updatedAt": "2026-11-06T14:07:31.971Z"
+}

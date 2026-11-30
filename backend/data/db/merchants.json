@@ -1,0 +1,152 @@
+[
+  {
+    "_id": "m_shopee",
+    "name": "Shopee",
+    "slug": "shopee",
+    "logo": "https://cf.shopee.vn/file/d4bbea4570b93bfd5fc65a6f88d44ca1",
+    "category": "Mua sắm",
+    "maxCashbackRate": 20,
+    "displayCashback": "Hoàn tiền đến 20%",
+    "description": "Sàn thương mại điện tử hàng đầu Đông Nam Á với hàng triệu mặt hàng đa dạng.",
+    "avgConfirmationDays": 30,
+    "partnerCommissionRate": 0.1,
+    "rating": 4.9,
+    "totalOrders": 142000,
+    "popular": true,
+    "terms": [
+      "Không áp dụng khi dùng mã giảm giá ngoài Luvio",
+      "Cashback ghi nhận trong vòng 48h sau khi đặt hàng"
+    ]
+  },
+  {
+    "_id": "m_lazada",
+    "name": "Lazada",
+    "slug": "lazada",
+    "logo": "https://lzd-img-global.slatic.net/g/tps/tfs/TB19yZ2XVP7gK0jSZFjXXc5aXXa-600-600.png",
+    "category": "Mua sắm",
+    "maxCashbackRate": 15,
+    "displayCashback": "Hoàn tiền đến 15%",
+    "description": "Mua sắm trực tuyến chính hãng LazMall cùng ngập tràn ưu đãi hấp dẫn.",
+    "avgConfirmationDays": 25,
+    "partnerCommissionRate": 0.08,
+    "rating": 4.8,
+    "totalOrders": 98000,
+    "popular": true,
+    "terms": [
+      "Đơn hàng hủy hoặc hoàn tiền sẽ không được tính cashback",
+      "Hoàn tất đối soát sau 25 ngày"
+    ]
+  },
+  {
+    "_id": "m_tiki",
+    "name": "Tiki",
+    "slug": "tiki",
+    "logo": "https://salt.tikicdn.com/ts/upload/e4/49/6c/270be9839aa7880f60771664c0977202.png",
+    "category": "Mua sắm",
+    "maxCashbackRate": 12,
+    "displayCashback": "Hoàn tiền đến 12%",
+    "description": "TikiNOW giao nhanh 2 giờ, cam kết 100% hàng thật và bồi hoàn nếu giả mạo.",
+    "avgConfirmationDays": 20,
+    "partnerCommissionRate": 0.07,
+    "rating": 4.8,
+    "totalOrders": 76000,
+    "popular": true,
+    "terms": [
+      "Áp dụng cho mọi danh mục sách, điện tử, gia dụng",
+      "Tối đa 150.000đ mỗi đơn hàng"
+    ]
+  },
+  {
+    "_id": "m_grab",
+    "name": "Grab",
+    "slug": "grab",
+    "logo": "https://assets.grab.com/wp-content/uploads/sites/4/2021/04/15152028/grab-logo-circle.png",
+    "category": "Ăn uống",
+    "maxCashbackRate": 10,
+    "displayCashback": "Hoàn tiền đến 10%",
+    "description": "Dịch vụ đặt đồ ăn GrabFood, di chuyển GrabCar/Bike và giao hàng siêu tốc.",
+    "avgConfirmationDays": 14,
+    "partnerCommissionRate": 0.06,
+    "rating": 4.9,
+    "totalOrders": 112000,
+    "popular": true,
+    "terms": [
+      "Áp dụng đơn hàng GrabFood & GrabExpress",
+      "Ghi nhận sau khi cuốc xe hoàn tất"
+    ]
+  },
+  {
+    "_id": "m_booking",
+    "name": "Booking.com",
+    "slug": "booking-com",
+    "logo": "https://cf.bstatic.com/static/img/b9_logo/bf82a3224b1793796cb6be879f57c6dd6b18536b.png",
+    "category": "Du lịch",
+    "maxCashbackRate": 8,
+    "displayCashback": "Hoàn tiền đến 8%",
+    "description": "Đặt phòng khách sạn, resort, căn hộ nghỉ dưỡng khắp thế giới với giá tốt.",
+    "avgConfirmationDays": 45,
+    "partnerCommissionRate": 0.05,
+    "rating": 4.7,
+    "totalOrders": 43000,
+    "popular": true,
+    "terms": [
+      "Cashback khả dụng sau khi trả phòng (check-out) thành công",
+      "Không áp dụng cho đơn hủy phòng"
+    ]
+  },
+  {
+    "_id": "m_agoda",
+    "name": "Agoda",
+    "slug": "agoda",
+    "logo": "https://cdn6.agoda.net/images/kite-kitchen/brand-logo/agoda-logo.svg",
+    "category": "Du lịch",
+    "maxCashbackRate": 8,
+    "displayCashback": "Hoàn tiền đến 8%",
+    "description": "Nền tảng đặt phòng du lịch, vé máy bay và tour trải nghiệm với ưu đãi độc quyền.",
+    "avgConfirmationDays": 40,
+    "partnerCommissionRate": 0.05,
+    "rating": 4.7,
+    "totalOrders": 52000,
+    "popular": true,
+    "terms": [
+      "Xác nhận tự động sau ngày hoàn tất lưu trú 30 ngày",
+      "Áp dụng trên giá phòng trước thuế phí"
+    ]
+  },
+  {
+    "_id": "m_highlands",
+    "name": "Highlands Coffee",
+    "slug": "highlands-coffee",
+    "logo": "https://www.highlandscoffee.com.vn/vnt_upload/weblink/logo_highlands.png",
+    "category": "Ăn uống",
+    "maxCashbackRate": 15,
+    "displayCashback": "Hoàn tiền 10% - 15%",
+    "description": "Thương hiệu cà phê Việt Nam danh tiếng, đậm vị truyền thống và phong cách hiện đại.",
+    "avgConfirmationDays": 7,
+    "partnerCommissionRate": 0.09,
+    "rating": 4.9,
+    "totalOrders": 68000,
+    "popular": true,
+    "terms": [
+      "Áp dụng quét mã thanh toán Luvio QR tại cửa hàng hoặc đặt qua ứng dụng"
+    ]
+  },
+  {
+    "_id": "m_lotte",
+    "name": "LOTTE Mart",
+    "slug": "lotte-mart",
+    "logo": "https://lottemart.vn/media/wysiwyg/logo.png",
+    "category": "Siêu thị",
+    "maxCashbackRate": 8,
+    "displayCashback": "Hoàn tiền đến 8%",
+    "description": "Chuỗi siêu thị tiện ích phong phú thực phẩm tươi sống, hàng tiêu dùng chuẩn Hàn Quốc.",
+    "avgConfirmationDays": 14,
+    "partnerCommissionRate": 0.05,
+    "rating": 4.8,
+    "totalOrders": 39000,
+    "popular": true,
+    "terms": [
+      "Áp dụng đơn hàng online và thanh toán liên kết tại quầy thu ngân"
+    ]
+  }
+]

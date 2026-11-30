@@ -1,0 +1,51 @@
+[
+  {
+    "id": "RSK-2026-081",
+    "entityType": "USER",
+    "entityId": "USR-88203",
+    "entityName": "Lê Hoàng Nam (Referral Farm)",
+    "severity": "CRITICAL",
+    "signalType": "SELF_REFERRAL",
+    "description": "Tài khoản đăng ký 14 tài khoản F1 trong vòng 48h từ cùng dải IP mạng Viettel 115.78.x.x và dùng cùng số thẻ thanh toán ảo.",
+    "relatedAmount": 6300000,
+    "assignedTo": "Trần Vũ Hoàng (Risk)",
+    "status": "FROZEN",
+    "detectedAt": "05/11/2026 09:30:00",
+    "_id": "RSK-2026-081",
+    "createdAt": "2026-11-30T12:55:20.014Z",
+    "updatedAt": "2026-11-30T12:55:20.014Z"
+  },
+  {
+    "id": "RSK-2026-080",
+    "entityType": "TRANSACTION",
+    "entityId": "TX-900817",
+    "entityName": "Đơn hàng Shopee 4.200.000 VNĐ",
+    "severity": "HIGH",
+    "signalType": "COUPON_ABUSE",
+    "description": "Người dùng áp dụng coupon Luvio đồng thời với hành vi click burst 85 clicks trong 30 giây để cố tình kích hoạt nhiều tracking cookie.",
+    "relatedAmount": 315000,
+    "assignedTo": "Trần Vũ Hoàng (Risk)",
+    "status": "INVESTIGATING",
+    "detectedAt": "04/11/2026 21:15:00",
+    "_id": "RSK-2026-080",
+    "createdAt": "2026-11-30T12:55:20.014Z",
+    "updatedAt": "2026-11-30T12:55:20.014Z"
+  },
+  {
+    "id": "RSK-2026-079",
+    "entityType": "PAYOUT",
+    "entityId": "PAY-77101",
+    "entityName": "Yêu cầu rút tiền 3.500.000 VNĐ",
+    "severity": "HIGH",
+    "signalType": "PAYOUT_IRREGULARITY",
+    "description": "Yêu cầu rút tiền xuất phát từ tài khoản đang bị nghi ngờ farm referral; tiền chưa qua chu kỳ holding an toàn 30 ngày.",
+    "relatedAmount": 3500000,
+    "assignedTo": "Trần Vũ Hoàng (Risk)",
+    "status": "PENALIZED",
+    "detectedAt": "04/11/2026 18:05:00",
+    "resolutionNote": "Đã từ chối lệnh rút tiền và khóa tài khoản chờ giải trình chứng từ mua sắm thực tế.",
+    "_id": "RSK-2026-079",
+    "createdAt": "2026-11-30T12:55:20.014Z",
+    "updatedAt": "2026-11-30T12:55:20.014Z"
+  }
+]

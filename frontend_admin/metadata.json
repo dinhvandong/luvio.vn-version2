@@ -1,0 +1,8 @@
+{
+  "name": "Remix Luvio Super Admin - Cổng Quản Trị Trung Tâm",
+  "description": "Trung tâm quản trị toàn bộ nền tảng Luvio: Giám sát GMV, hoa hồng, cashback, đối soát 3 bên, sổ cái bất biến, duyệt payout maker-checker và kiểm soát rủi ro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
